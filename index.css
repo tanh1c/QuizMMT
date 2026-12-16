@@ -991,3 +991,16 @@ input[type="checkbox"] {
         padding: 1.5rem;
     }
 }
+
+
+/* Optional answer explanation shown only after checking or submitting. */
+.answer-explanation {
+    margin-top: 1.25rem;
+    padding: 1rem 1.125rem;
+    background: var(--brand-soft);
+    color: var(--text-main);
+    border-left: 3px solid var(--brand-primary);
+    border-radius: var(--radius-md);
+    font-size: 0.95rem;
+    line-height: 1.65;
+}

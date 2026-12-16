@@ -1,0 +1,1129 @@
+{
+  "quiz": {
+    "title": "Tư tưởng Hồ Chí Minh (SP1037) – Đề 02 – Phân biệt khái niệm",
+    "total_questions": 40,
+    "recommended_minutes": 50,
+    "questions": [
+      {
+        "question_number": 1,
+        "question_text": "Quan điểm về bước đi xây dựng CNXH ở Việt Nam là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đi từng bước phù hợp thực tế, chống tư tưởng chủ quan và nóng vội",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Thực hiện đồng loạt các mục tiêu ngay khi hoàn thành cách mạng dân tộc",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Ưu tiên áp dụng nguyên mẫu phát triển của các nước xã hội chủ nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Hoàn tất cải tạo quan hệ sản xuất rồi mới phát triển lực lượng sản xuất",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Xuất phát thấp nên phải có bước đi thích hợp, không máy móc hay đốt cháy giai đoạn."
+      },
+      {
+        "question_number": 2,
+        "question_text": "Các lực lượng đoàn kết quốc tế được Hồ Chí Minh quan tâm tập hợp gồm nhóm nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Phong trào công nhân quốc tế; các đảng dân chủ tư sản; các liên minh kinh tế",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Phong trào cộng sản, công nhân; giải phóng dân tộc; tiến bộ, yêu hòa bình",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Phong trào giải phóng dân tộc; hiệp hội kinh tế; các tổ chức thương mại quốc tế",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phong trào tiến bộ xã hội; các tổ chức tôn giáo; các liên minh quân sự khu vực",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ba nhóm chính gồm phong trào cộng sản và công nhân quốc tế, phong trào giải phóng dân tộc, lực lượng tiến bộ yêu chuộng hòa bình."
+      },
+      {
+        "question_number": 3,
+        "question_text": "Theo Hồ Chí Minh, lực lượng của cách mạng giải phóng dân tộc ở Việt Nam là lực lượng nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Toàn thể dân tộc, lấy liên minh công nhân – nông dân làm nền tảng",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Các tổ chức yêu nước, với tư sản dân tộc giữ vai trò nòng cốt",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Các giai cấp lao động, với trí thức giữ vai trò lãnh đạo",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Giai cấp công nhân, với lực lượng nông dân đóng vai trò hỗ trợ",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cách mạng giải phóng dân tộc là sự nghiệp của toàn dân; công nông là gốc của cách mạng."
+      },
+      {
+        "question_number": 4,
+        "question_text": "Người dân bỏ phiếu bầu đại biểu Quốc hội để đại biểu thực hiện quyền lực thay mình là hình thức nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dân chủ đại diện",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Dân chủ tự quản",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Dân chủ trực tiếp",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Dân chủ nội bộ",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Thông qua người đại diện được bầu là cách thực hiện quyền làm chủ gián tiếp; bản thân hành vi bỏ phiếu là trực tiếp."
+      },
+      {
+        "question_number": 5,
+        "question_text": "Điều kiện nào thể hiện quan điểm khoan dung, độ lượng trong xây dựng khối đại đoàn kết?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập hợp người có cùng quá trình hoạt động và lập trường chính trị",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tập hợp những người có vị trí tương đương về địa vị xã hội",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tập hợp thành viên sau khi thống nhất mọi khác biệt về chính kiến",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đoàn kết cả người có quá khứ khác biệt nếu thật lòng yêu nước",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Hồ Chí Minh trân trọng điểm tương đồng và lòng yêu nước, gác khác biệt thứ yếu để đoàn kết."
+      },
+      {
+        "question_number": 6,
+        "question_text": "Độc lập dân tộc và CNXH có quan hệ như thế nào trong tư tưởng Hồ Chí Minh?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Độc lập là điều kiện kỹ thuật; CNXH là biện pháp xây dựng chính quyền",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Độc lập là mục tiêu trước mắt; CNXH là nhiệm vụ độc lập không liên quan",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Độc lập là kết quả của CNXH; CNXH là tiền đề giành chính quyền",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Độc lập là tiền đề đi lên CNXH; CNXH củng cố độc lập vững chắc",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Hai mục tiêu gắn bó biện chứng; không thể có độc lập bền vững nếu nhân dân còn khổ cực, bị áp bức."
+      },
+      {
+        "question_number": 7,
+        "question_text": "Khi nói văn hóa là một mặt trận, Hồ Chí Minh nhấn mạnh vai trò nào của văn nghệ sĩ?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tổ chức hoạt động chính trị thay cho những cơ quan quản lý văn hóa",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tập trung bảo tồn nghệ thuật truyền thống trước khi tiếp thu văn hóa mới",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tham gia phục vụ sự nghiệp cách mạng bằng hoạt động sáng tạo văn hóa",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Phát triển chuyên môn nghệ thuật tách khỏi các nhiệm vụ xã hội",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Văn hóa nghệ thuật có nhiệm vụ góp phần đấu tranh cho độc lập, tiến bộ xã hội; văn nghệ sĩ là chiến sĩ trên mặt trận ấy."
+      },
+      {
+        "question_number": 8,
+        "question_text": "Muốn hình thành khối đại đoàn kết toàn dân tộc bền vững, cần xây dựng trước hết trên điểm tương đồng nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lợi ích riêng của các giai cấp giữ vị trí nòng cốt",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Sự đồng nhất về tư tưởng và trình độ văn hóa của thành viên",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Lợi ích tối cao của dân tộc và quyền lợi cơ bản của nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Sự thống nhất về tổ chức, nghề nghiệp và tôn giáo của nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Lợi ích chung là ngọn cờ tập hợp lực lượng; có thể tồn tại khác biệt không trái với lợi ích tối cao."
+      },
+      {
+        "question_number": 9,
+        "question_text": "Tại sao phải có công tác dân vận trong xây dựng đại đoàn kết toàn dân tộc?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Để tập trung các tổ chức quần chúng vào cùng một cơ quan hành chính",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Để thay các tổ chức đại diện dân bằng hoạt động vận động trực tiếp",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Để thống nhất mọi nhu cầu cá nhân theo cùng một khuôn mẫu",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Để nhân dân hiểu, đồng thuận và tự giác hành động vì lợi ích chung",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Tuyên truyền, giải thích, tổ chức và vận động giúp nhân dân hiểu và tự giác tham gia sự nghiệp chung."
+      },
+      {
+        "question_number": 10,
+        "question_text": "Một người sử dụng đúng ngân sách công, không nhận lợi ích riêng trái quy định thể hiện trực tiếp phẩm chất nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Chính",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kiệm",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Cần",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Liêm",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Liêm là trong sạch, không tham lam của cải, địa vị; kiệm nhấn mạnh tránh lãng phí, cần là siêng năng, chính là ngay thẳng."
+      },
+      {
+        "question_number": 11,
+        "question_text": "Tư tưởng Nhà nước vì nhân dân được thể hiện rõ nhất trong trường hợp nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Người dân có quyền trực tiếp hoặc gián tiếp tham gia quản lý",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Chính sách hướng tới lợi ích, hạnh phúc của nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Cán bộ được bổ nhiệm theo đúng thẩm quyền và thủ tục",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Cơ quan quyền lực nhà nước được thành lập thông qua bầu cử",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vì dân nói đến mục đích phục vụ; các phương án khác chủ yếu thể hiện do dân, của dân hoặc tính hợp pháp."
+      },
+      {
+        "question_number": 12,
+        "question_text": "Nhận định nào phân biệt đúng nền tảng và chủ thể của khối đại đoàn kết dân tộc?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nền tảng là Đảng Cộng sản; chủ thể là các tổ chức công đoàn và nông hội",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Nền tảng là liên minh công – nông – trí thức; chủ thể là toàn thể nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Nền tảng là toàn thể nhân dân; chủ thể là liên minh công – nông – trí thức",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Nền tảng là Mặt trận; chủ thể là các tổ chức lãnh đạo trong Mặt trận",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Liên minh giữ vai trò nền tảng vững chắc; chủ thể rộng hơn, gồm mọi người Việt Nam có thể đoàn kết."
+      },
+      {
+        "question_number": 13,
+        "question_text": "Phương thức tốt nhất để Đảng giữ mối liên hệ mật thiết với nhân dân theo Hồ Chí Minh là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tăng số lượng tổ chức quần chúng và các phong trào thi đua",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Mở rộng cơ quan quản lý để truyền đạt chủ trương tới nhân dân",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Lắng nghe, học hỏi nhân dân, chịu sự giám sát và tận tụy phục vụ dân",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Phân công đảng viên xuống cơ sở để triển khai nhiệm vụ chuyên môn",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đảng vừa lãnh đạo, vừa là người phục vụ nhân dân; phải dựa vào dân và chịu sự kiểm tra của dân."
+      },
+      {
+        "question_number": 14,
+        "question_text": "Giải phóng hoàn toàn, triệt để theo logic tư tưởng Hồ Chí Minh được hiểu đúng nhất như thế nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xác lập chủ quyền, sau đó ưu tiên phát triển riêng sức mạnh vật chất",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Gắn giải phóng dân tộc, giai cấp và xã hội với giải phóng con người",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Hoàn thành giải phóng dân tộc rồi giữ nguyên các quan hệ xã hội cũ",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Giành chính quyền đồng thời xác lập bình đẳng về thu nhập trong xã hội",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Độc lập chính trị chưa đủ; cần xóa áp bức, bóc lột và phát triển tự do, hạnh phúc của con người."
+      },
+      {
+        "question_number": 15,
+        "question_text": "Điểm nào thể hiện sự vận dụng sáng tạo quy luật thành lập đảng kiểu mới của chủ nghĩa Mác – Lênin vào Việt Nam?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thay phong trào công nhân bằng phong trào yêu nước làm cơ sở thành lập Đảng",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đặt phong trào nông dân ngang với học thuyết Mác – Lênin làm nền tảng",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đưa phong trào dân chủ tư sản vào vị trí thay cho phong trào công nhân",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Kết hợp thêm phong trào yêu nước với lý luận Mác – Lênin và phong trào công nhân",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Yếu tố yêu nước phản ánh đặc điểm thuộc địa Việt Nam và lịch sử phong trào dân tộc."
+      },
+      {
+        "question_number": 16,
+        "question_text": "Theo Hồ Chí Minh, nguy cơ quan liêu, tham ô, lãng phí trong Nhà nước nảy sinh từ nguyên nhân chủ quan nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cơ cấu kinh tế thay đổi, nguồn lực hạn chế và năng suất thấp",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Phong tục xã hội khác nhau và trình độ chuyên môn chưa đồng đều",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Chủ nghĩa cá nhân, thiếu tu dưỡng, xa dân và thiếu trách nhiệm",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Phạm vi quản lý mở rộng, khối lượng công việc tăng lên",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Chủ nghĩa cá nhân và sự thoái hóa của cán bộ là nguyên nhân chủ quan sâu xa; cơ chế kiểm tra yếu làm nguy cơ tăng lên."
+      },
+      {
+        "question_number": 17,
+        "question_text": "Điểm sáng tạo của Hồ Chí Minh khi giải quyết nhiệm vụ dân tộc và giai cấp ở thuộc địa là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đặt giải phóng dân tộc lên hàng đầu, gắn với mục tiêu giải phóng giai cấp",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Đặt nhiệm vụ giải phóng giai cấp ở chính quốc làm điều kiện tiên quyết",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Thực hiện hai nhiệm vụ đồng thời với cùng mức độ trong mọi giai đoạn",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đặt nhiệm vụ cải cách ruộng đất lên trước, coi độc lập là hệ quả tiếp theo",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ở Việt Nam thuộc địa, giải phóng dân tộc là nhiệm vụ cấp thiết, tạo điều kiện giải phóng giai cấp sau đó."
+      },
+      {
+        "question_number": 18,
+        "question_text": "Nguyên tắc nào phải được giữ vững khi thực hiện đoàn kết quốc tế?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đặt lợi ích quốc tế lên trước mọi lợi ích chính đáng của dân tộc",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Dựa vào sự lãnh đạo của các phong trào cách mạng nước ngoài",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Giữ độc lập, tự chủ và đoàn kết theo mục tiêu, lợi ích chung",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Thống nhất mọi mô hình phát triển, tổ chức và đường lối chính trị",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đoàn kết quốc tế phải có lý, có tình và bảo đảm độc lập, tự chủ, không ỷ lại."
+      },
+      {
+        "question_number": 19,
+        "question_text": "Theo Hồ Chí Minh, trong kiểm soát quyền lực nhà nước, chủ thể có quyền kiểm soát tối cao là ai?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Quốc hội",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Chính phủ",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đảng viên",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nhân dân là chủ thể tối cao của quyền lực, có quyền kiểm tra, giám sát bộ máy do mình ủy quyền."
+      },
+      {
+        "question_number": 20,
+        "question_text": "Đại đoàn kết toàn dân tộc phải đặt dưới sự lãnh đạo của Đảng nhằm bảo đảm điều gì?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Định hướng mục tiêu, đường lối để đoàn kết phục vụ sự nghiệp chung",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Mọi vấn đề của Mặt trận đều do một cấp hành chính quyết định",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Các thành viên có cùng lợi ích riêng và cùng phương thức tổ chức",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Mọi tổ chức xã hội được hợp nhất vào một tổ chức chính trị duy nhất",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Lãnh đạo nhằm định hướng và tổ chức sức mạnh chung; không đồng nghĩa xóa bỏ tính đa dạng của thành viên."
+      },
+      {
+        "question_number": 21,
+        "question_text": "Phương pháp căn bản để xây dựng con người mới theo tư tưởng Hồ Chí Minh là gì?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập trung nâng cao học vấn, xem đó là thước đo phẩm chất duy nhất",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kết hợp giáo dục, tự giáo dục, hoạt động thực tiễn và nêu gương",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng khuôn mẫu đạo đức thống nhất và hạn chế khác biệt cá nhân",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phát triển kinh tế trước, giáo dục đạo đức sau theo từng giai đoạn",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Xây dựng con người cần phát triển cả đức và tài qua giáo dục, tự giáo dục, thực tiễn và nêu gương."
+      },
+      {
+        "question_number": 22,
+        "question_text": "Một cán bộ luôn yêu cầu cấp dưới thực hiện quy định nhưng bản thân không thực hiện đã vi phạm nguyên tắc nào rõ nhất?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng đạo đức mới đi đôi với chống cái xấu",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thường xuyên tự phê bình và phê bình",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Nói đi đôi với làm, nêu gương",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Kiên trì tu dưỡng đạo đức suốt đời",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sự thiếu nhất quán giữa lời nói và việc làm vi phạm trực tiếp nguyên tắc nêu gương."
+      },
+      {
+        "question_number": 23,
+        "question_text": "Định nghĩa tư tưởng Hồ Chí Minh được Đại hội IX của Đảng làm rõ nhấn mạnh đặc điểm nào?",
+        "topic": "Chương 1 – Khái niệm, đối tượng và phương pháp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hệ thống quan điểm về đấu tranh giải phóng dân tộc và tổ chức chính quyền",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Hệ thống quan điểm sâu sắc, toàn diện về vấn đề cơ bản của cách mạng Việt Nam",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Hệ thống luận điểm về vận dụng học thuyết Mác vào phát triển lực lượng sản xuất",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Hệ thống phương pháp hoạt động thực tiễn của phong trào công nhân Việt Nam",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tư tưởng Hồ Chí Minh là một hệ thống toàn diện, không thu hẹp vào một lĩnh vực riêng."
+      },
+      {
+        "question_number": 24,
+        "question_text": "Trong tư tưởng Hồ Chí Minh, nguyên tắc xây dựng CNXH ở thời kỳ quá độ nào thể hiện đồng thời hai nhiệm vụ cải tạo và kiến thiết?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tự phê bình và phê bình",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Nói đi đôi với làm",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tập thể lãnh đạo, cá nhân phụ trách",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Xây đi đôi với chống",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Trong xây dựng CNXH, phải kiến tạo những nhân tố mới đồng thời chống tàn dư và trở lực của xã hội cũ."
+      },
+      {
+        "question_number": 25,
+        "question_text": "Pháp quyền nhân nghĩa trong tư tưởng Hồ Chí Minh nhấn mạnh yêu cầu nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Pháp luật duy trì quan hệ hành chính bằng việc hạn chế quyền cá nhân",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Pháp luật hướng đến hòa giải đạo đức thay cho việc áp dụng chế tài",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Pháp luật chú trọng quyền hành pháp, đặt kỷ cương trên quyền con người",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Pháp luật bảo vệ quyền con người, kết hợp tính nghiêm minh và nhân văn",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Nhà nước pháp quyền nhân nghĩa phải bảo vệ quyền, lợi ích chính đáng và coi trọng giáo dục, nhân văn."
+      },
+      {
+        "question_number": 26,
+        "question_text": "Trong thời kỳ quá độ, biện pháp cơ bản nào phù hợp với quan điểm đem tài dân, sức dân để làm lợi cho dân?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập trung phát triển cơ sở vật chất trước khi huy động nhân dân tham gia",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Huy động tài, sức của dân dưới sự tổ chức, hướng dẫn của Nhà nước",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Ưu tiên nguồn vốn và kinh nghiệm quốc tế để xây dựng nền kinh tế",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Duy trì cơ chế phân phối đồng đều để huy động mọi tầng lớp lao động",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Xây dựng CNXH là sự nghiệp của nhân dân, Nhà nước tổ chức và hướng dẫn, lấy lợi ích của dân làm mục tiêu."
+      },
+      {
+        "question_number": 27,
+        "question_text": "Trong quan hệ với Mặt trận dân tộc thống nhất, Đảng Cộng sản Việt Nam có vị trí nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Là thành viên có chức năng giống mọi thành viên khác trong Mặt trận",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Là tổ chức đứng ngoài Mặt trận để kiểm tra hoạt động của Mặt trận",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Vừa là thành viên Mặt trận, vừa có trách nhiệm lãnh đạo Mặt trận",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Là cơ quan hành chính chỉ đạo trực tiếp từng đoàn thể trong Mặt trận",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đảng không đứng ngoài Mặt trận; sự lãnh đạo phải bằng đường lối đúng, vận động và uy tín thực tế."
+      },
+      {
+        "question_number": 28,
+        "question_text": "Đặc trưng chính trị của CNXH theo Hồ Chí Minh được diễn đạt trực tiếp nhất bằng ý nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Chế độ do Nhà nước quản lý toàn bộ đời sống của nhân dân",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Chế độ chính trị do nhân dân làm chủ dưới sự lãnh đạo của Đảng",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Chế độ do các tổ chức đoàn thể trực tiếp nắm quyền lực",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Chế độ do giai cấp nông dân làm chủ trên nền công hữu",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đặc trưng chính trị là nhân dân làm chủ; Đảng lãnh đạo nhằm phát huy quyền làm chủ."
+      },
+      {
+        "question_number": 29,
+        "question_text": "Nhà nước thượng tôn pháp luật theo Hồ Chí Minh có đặc điểm cốt yếu nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quản lý chủ yếu bằng mệnh lệnh hành chính, bổ sung các quy định pháp luật",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Quản lý xã hội bằng Hiến pháp, pháp luật và mọi chủ thể phải chấp hành",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Quản lý bằng các chuẩn mực đạo đức khi pháp luật chưa được đồng thuận",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Quản lý bằng quy định nội bộ của từng ngành kết hợp giáo dục đạo đức",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Thượng tôn pháp luật yêu cầu pháp luật được tôn trọng và thực thi nghiêm minh, kể cả đối với người có chức vụ."
+      },
+      {
+        "question_number": 30,
+        "question_text": "Điểm khác biệt của nhân tố chủ quan so với các cơ sở khách quan hình thành tư tưởng Hồ Chí Minh là gì?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Năng lực tư duy, phẩm chất đạo đức và trải nghiệm thực tiễn của Người",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Những biến đổi của chủ nghĩa tư bản và sự ra đời của chủ nghĩa đế quốc",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Những trào lưu tư tưởng tiến bộ trong văn hóa phương Đông, phương Tây",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Truyền thống yêu nước và tinh thần gắn kết cộng đồng của dân tộc",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Nhân tố chủ quan thuộc phẩm chất, trí tuệ, ý chí và hoạt động thực tiễn của chính Hồ Chí Minh."
+      },
+      {
+        "question_number": 31,
+        "question_text": "Theo Hồ Chí Minh, mối quan hệ giữa lợi ích cá nhân và lợi ích tập thể trong xây dựng CNXH cần được xử lý ra sao?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hạn chế mọi lợi ích cá nhân để mở rộng lợi ích chung của tập thể",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đồng nhất lợi ích cá nhân với lợi ích tập thể ở mọi tình huống",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đặt lợi ích cá nhân độc lập với trách nhiệm đối với lợi ích tập thể",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Kết hợp hài hòa lợi ích cá nhân chính đáng với lợi ích tập thể",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Chống chủ nghĩa cá nhân không có nghĩa là phủ nhận lợi ích cá nhân chính đáng."
+      },
+      {
+        "question_number": 32,
+        "question_text": "Nguyên tắc nào thể hiện trực tiếp việc Đảng phải thường xuyên khắc phục sai lầm và khuyết điểm nội bộ?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập thể lãnh đạo, cá nhân phụ trách",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đoàn kết thống nhất trong Đảng",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tự phê bình và phê bình",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Kỷ luật nghiêm minh, tự giác",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tự phê bình và phê bình giúp nhìn nhận, sửa chữa khuyết điểm, tăng cường đoàn kết; không nhằm công kích cá nhân."
+      },
+      {
+        "question_number": 33,
+        "question_text": "Theo Hồ Chí Minh, chống chủ nghĩa cá nhân đồng thời phải làm gì?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập trung vào kỷ luật tập thể thay cho quá trình tự tu dưỡng",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Bồi dưỡng đạo đức, tôn trọng lợi ích chính đáng của cá nhân",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Hạn chế phát triển tài năng riêng nhằm bảo đảm sự bình đẳng",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đồng nhất nhu cầu của mọi cá nhân với mục tiêu chung của xã hội",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Xây và chống gắn với nhau; chống chủ nghĩa cá nhân không phải chà đạp lợi ích chính đáng."
+      },
+      {
+        "question_number": 34,
+        "question_text": "Trong nguyên tắc tập thể lãnh đạo, cá nhân phụ trách, vai trò của cá nhân phụ trách là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Chịu trách nhiệm thực hiện công việc theo quyết định tập thể",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Thực thi công việc theo quan điểm riêng sau khi tập thể góp ý",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Thay mặt tập thể tự quyết định các chủ trương chưa được bàn bạc",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phân chia trách nhiệm chung đồng đều cho mọi thành viên",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tập thể bàn bạc tránh độc đoán, cá nhân phụ trách tránh tình trạng không ai chịu trách nhiệm."
+      },
+      {
+        "question_number": 35,
+        "question_text": "Quan hệ giữa văn hóa và kinh tế theo tư tưởng Hồ Chí Minh được hiểu thế nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Văn hóa phát triển hoàn chỉnh rồi mới tạo tiền đề hình thành kinh tế",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kinh tế quyết định văn hóa theo một chiều, văn hóa ít có tác động trở lại",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Kinh tế tạo điều kiện phát triển văn hóa, văn hóa thúc đẩy phát triển kinh tế",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Văn hóa và kinh tế có thể phát triển độc lập trong từng giai đoạn",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Kinh tế là nền tảng vật chất; văn hóa có tác động tích cực trở lại, cần phát triển đồng bộ."
+      },
+      {
+        "question_number": 36,
+        "question_text": "Việc Hồ Chí Minh đề nghị tổ chức tổng tuyển cử và xây dựng Hiến pháp ngay sau Cách mạng Tháng Tám nhằm trực tiếp thực hiện yêu cầu nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng nhà nước hợp hiến, hợp pháp",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng bộ máy hành chính chuyên nghiệp",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng nền kinh tế độc lập, tự chủ",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Xây dựng hệ thống đoàn thể nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tổng tuyển cử năm 1946 và Hiến pháp năm 1946 tạo cơ sở dân chủ, pháp lý của Nhà nước mới."
+      },
+      {
+        "question_number": 37,
+        "question_text": "Sự kiện nào có ý nghĩa mở ra con đường giải phóng mới cho các dân tộc thuộc địa trong bối cảnh đầu thế kỷ XX?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hội nghị Versailles năm 1919",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Quốc tế Cộng sản thành lập năm 1919",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Cách mạng Tháng Mười Nga năm 1917",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Cách mạng Tân Hợi ở Trung Quốc năm 1911",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cách mạng Tháng Mười là sự kiện thực tiễn có ảnh hưởng sâu sắc đến việc tìm đường cứu nước của Nguyễn Ái Quốc."
+      },
+      {
+        "question_number": 38,
+        "question_text": "Trong quá trình hình thành tư tưởng Hồ Chí Minh, sự kiện nào đánh dấu bước chuyển từ người yêu nước thành người cộng sản?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thành lập Hội Việt Nam Cách mạng Thanh niên năm 1925",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Gửi Bản Yêu sách của nhân dân An Nam tới Hội nghị Versailles năm 1919",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Thống nhất các tổ chức cộng sản để thành lập Đảng năm 1930",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tham gia Đại hội Tours và tán thành Quốc tế Cộng sản năm 1920",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Năm 1920, Người đọc Luận cương của Lênin, bỏ phiếu tán thành Quốc tế III và tham gia sáng lập Đảng Cộng sản Pháp."
+      },
+      {
+        "question_number": 39,
+        "question_text": "Mục tiêu kinh tế của CNXH trong tư tưởng Hồ Chí Minh là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Phát triển kinh tế cao trên cơ sở lực lượng sản xuất hiện đại, vì nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Phát triển kinh tế theo chế độ sở hữu và phân phối bình quân giữa mọi thành viên",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Phát triển kinh tế tự cấp, giảm dần quan hệ trao đổi với bên ngoài",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phát triển kinh tế tập trung vào công nghiệp, tách khỏi nhu cầu đời sống",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mục tiêu kinh tế gắn với năng suất, cải thiện đời sống và quan hệ sản xuất phù hợp."
+      },
+      {
+        "question_number": 40,
+        "question_text": "Một đảng viên thực hiện đúng nguyên tắc kỷ luật nghiêm minh, tự giác khi nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ưu tiên giữ hòa khí trong tổ chức để tránh bất đồng quan điểm",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thực hiện nghị quyết phù hợp quan điểm riêng của mình",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Chỉ thực hiện nhiệm vụ khi có kiểm tra trực tiếp của cấp trên",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tự giác chấp hành nghị quyết, điều lệ và quy định của Đảng",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Kỷ luật phải nghiêm và tự giác, không thuần túy là sự tuân thủ do bị giám sát."
+      }
+    ]
+  }
+}

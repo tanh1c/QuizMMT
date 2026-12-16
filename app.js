@@ -34,6 +34,15 @@ const submitBtn = document.getElementById('submit-btn');
 // Initialize
 async function init() {
     const categories = {
+        tthcm: {
+            containerId: 'chapter-list-tthcm',
+            chapters: [
+                { id: 'tthcm_de_01', name: 'Đề 01 – Trọng tâm thầy ôn', file: 'Question/TuTuongHoChiMinh/de_01.json' },
+                { id: 'tthcm_de_02', name: 'Đề 02 – Phân biệt khái niệm', file: 'Question/TuTuongHoChiMinh/de_02.json' },
+                { id: 'tthcm_de_03', name: 'Đề 03 – Vận dụng và tổng hợp', file: 'Question/TuTuongHoChiMinh/de_03.json' },
+                { id: 'tthcm_de_04', name: 'Đề 04 – Nâng cao, sát đề cũ', file: 'Question/TuTuongHoChiMinh/de_04.json' }
+            ]
+        },
         mmt: {
             containerId: 'chapter-list-mmt',
             chapters: [
@@ -576,6 +585,13 @@ function renderQuestion() {
         optionsListEl.appendChild(item);
     });
 
+    // Explanations must remain hidden until an answer is checked or reviewed.
+    const explanationEl = document.getElementById('answer-explanation');
+    const explanation = typeof q.explanation === 'string' ? q.explanation : '';
+    const showExplanation = Boolean(explanation && (state.reviewMode || hasChecked));
+    explanationEl.classList.toggle('hidden', !showExplanation);
+    explanationEl.textContent = showExplanation ? 'Giải thích: ' + explanation : '';
+
     // Update navigation buttons
     prevBtn.style.visibility = state.currentQuestionIndex === 0 ? 'hidden' : 'visible';
 
@@ -808,11 +824,13 @@ function calculateResults() {
 
         if (isCorrect) totalCorrect++;
 
-        if (!chapStats[q.chapterId]) {
-            chapStats[q.chapterId] = { name: q.chapterName, correct: 0, total: 0 };
+        const hasTopic = q.chapterId?.startsWith('tthcm_') && q.topic;
+        const statsKey = hasTopic ? 'tthcm:' + q.topic : q.chapterId;
+        if (!chapStats[statsKey]) {
+            chapStats[statsKey] = { name: hasTopic ? q.topic : q.chapterName, correct: 0, total: 0 };
         }
-        chapStats[q.chapterId].total++;
-        if (isCorrect) chapStats[q.chapterId].correct++;
+        chapStats[statsKey].total++;
+        if (isCorrect) chapStats[statsKey].correct++;
     });
 
     document.getElementById('total-score').textContent = `${totalCorrect}/${state.selectedQuestions.length}`;
@@ -1047,3 +1065,4 @@ function deleteCustomQuiz(index) {
 }
 
 init();
+
