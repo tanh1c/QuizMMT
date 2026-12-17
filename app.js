@@ -40,7 +40,11 @@ async function init() {
                 { id: 'tthcm_de_01', name: 'Đề 01 – Trọng tâm thầy ôn', file: 'Question/TuTuongHoChiMinh/de_01.json' },
                 { id: 'tthcm_de_02', name: 'Đề 02 – Phân biệt khái niệm', file: 'Question/TuTuongHoChiMinh/de_02.json' },
                 { id: 'tthcm_de_03', name: 'Đề 03 – Vận dụng và tổng hợp', file: 'Question/TuTuongHoChiMinh/de_03.json' },
-                { id: 'tthcm_de_04', name: 'Đề 04 – Nâng cao, sát đề cũ', file: 'Question/TuTuongHoChiMinh/de_04.json' }
+                { id: 'tthcm_de_04', name: 'Đề 04 – Nâng cao, sát đề cũ', file: 'Question/TuTuongHoChiMinh/de_04.json' },
+                { id: 'tthcm_de_05', name: 'Đề 05 – Mô phỏng HK222 (3576)', file: 'Question/TuTuongHoChiMinh/de_05.json' },
+                { id: 'tthcm_de_06', name: 'Đề 06 – Mô phỏng HK231 (4858)', file: 'Question/TuTuongHoChiMinh/de_06.json' },
+                { id: 'tthcm_de_07', name: 'Đề 07 – Mô phỏng HK232 (4858)', file: 'Question/TuTuongHoChiMinh/de_07.json' },
+                { id: 'tthcm_de_08', name: 'Đề 08 – Mô phỏng HK241 + trọng tâm', file: 'Question/TuTuongHoChiMinh/de_08.json' }
             ]
         },
         mmt: {

@@ -1,6 +1,6 @@
 # Ôn thi Tư tưởng Hồ Chí Minh (SP1037)
 
-Ngân hàng gồm 160 câu tự biên soạn, chia thành 4 đề không trùng nguyên văn câu hỏi, 40 câu/đề. Mỗi câu có một đáp án đúng, giải thích ngắn và chủ đề theo chương. Nên chọn 50 phút và tắt kiểm tra đáp án để mô phỏng thi; bật kiểm tra đáp án khi luyện tập.
+Ngân hàng gồm 320 câu tự biên soạn, chia thành 8 đề không trùng nguyên văn câu hỏi, 40 câu/đề. Mỗi câu có một đáp án đúng, giải thích ngắn và chủ đề theo chương. Nên chọn 50 phút và tắt kiểm tra đáp án để mô phỏng thi; bật kiểm tra đáp án khi luyện tập.
 
 | Đề | Nội dung | Câu |
 | --- | --- | ---: |
@@ -8,8 +8,12 @@ Ngân hàng gồm 160 câu tự biên soạn, chia thành 4 đề không trùng 
 | 02 | Phân biệt khái niệm dễ nhầm | 40 |
 | 03 | Vận dụng và tổng hợp | 40 |
 | 04 | Nâng cao, dạng hỏi tương tự đề cũ | 40 |
+| 05 | Mô phỏng HK222 (3576) | 40 |
+| 06 | Mô phỏng HK231 (4858) | 40 |
+| 07 | Mô phỏng HK232 (4858) | 40 |
+| 08 | Mô phỏng HK241 + trọng tâm giảng viên | 40 |
 
-Phân bổ tổng: chương 1 (5), chương 2 (14), chương 3 (37), chương 4 (50), chương 5 (28), chương 6 (26). Mỗi đề có 10 đáp án A, 10 B, 10 C, 10 D trước khi bật trộn đáp án. Các phương án được biên tập tránh lệch độ dài có hệ thống.
+Phân bổ tổng: chương 1 (6), chương 2 (46), chương 3 (78), chương 4 (94), chương 5 (55), chương 6 (41). Mỗi đề có 10 đáp án A, 10 B, 10 C, 10 D trước khi bật trộn đáp án. Các phương án được biên tập tránh lệch độ dài có hệ thống.
 
 ## Nguồn định hướng
 
@@ -25,3 +29,10 @@ Phân bổ tổng: chương 1 (5), chương 2 (14), chương 3 (37), chương 4 
 - Trung với nước, hiếu với dân: chuẩn mực bao trùm; cần, kiệm, liêm, chính, chí công vô tư: nội dung cốt lõi.
 - Vai trò văn hóa: 3 nhóm nội dung (mục tiêu và động lực; mặt trận; phục vụ nhân dân); cách tiếp cận văn hóa: 4.
 - 18/11/1930: Chỉ thị thành lập Hội Phản đế Đồng minh, hình thức đầu tiên của Mặt trận dân tộc thống nhất; không nhầm với Việt Minh năm 1941.
+
+
+## Bổ sung ngày 17/12/2026: bốn đề mô phỏng theo năm thi
+
+Đề 05–08 dựa trên dạng câu hỏi, nội dung, văn kiện và từ khóa của HK222, HK231, HK232, HK241. Các phương án được biên soạn lại nhằm phân biệt những khái niệm dễ nhầm, không sao chép toàn bộ đề cũ. Phân bổ từng đề có thể không đồng đều; đề HK231 đặc biệt thiên về chương 3–5, đề HK241 tăng phần Đảng và Nhà nước.
+
+**Lưu ý về đáp án tham khảo:** tài liệu HK232 có một số đáp án tô màu mâu thuẫn với nguồn gốc. Ví dụ, câu 8 hỏi bỏ sưu thuế cho dân cày nghèo thuộc [Chánh cương vắn tắt, mục C(d)](https://kllct.dlu.edu.vn/vi/tai-lieu-tham-khao-2785/chanh-cuong-van-tat-cua-dang-1930-3ed1e) (không phải Sách lược); câu 20 chuẩn mực bao trùm là [trung với nước, hiếu với dân](https://hochiminh.vn/book/tac-pham-ve-ho-chi-minh/tac-pham-trong-nuoc/phan-i-tutuong-ho-chi-minh-ve-dao-duc-334) (không phải cần, kiệm, liêm, chính). Không coi bản đáp án tô màu hoặc ghi nhớ HK241 là đáp án chính thức. Các câu không đủ rõ đã được đổi cách hỏi để có một đáp án đúng.
