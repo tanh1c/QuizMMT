@@ -314,7 +314,7 @@
       },
       {
         "question_number": 12,
-        "question_text": "Các hình thức tổ chức đoàn kết quốc tế trong tư tưởng Hồ Chí Minh được hình dung theo những cấp độ nào?",
+        "question_text": "Theo sơ đồ trong bài giảng, bốn hình thức mặt trận tổ chức đoàn kết quốc tế là gì?",
         "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
         "options": [
           {
@@ -334,11 +334,11 @@
           },
           {
             "id": "d",
-            "text": "Mặt trận đoàn kết Việt Nam; Đông Dương; nhân dân Á – Phi; nhân dân thế giới",
+            "text": "Đại đoàn kết giữa các dân tộc; Việt Nam – Lào – Campuchia; nhân dân Á – Phi; nhân dân thế giới",
             "is_correct": true
           }
         ],
-        "explanation": "Giáo trình trình bày bốn tầng mặt trận đoàn kết, từ Việt Nam, ba nước Đông Dương, Á – Phi đến phạm vi thế giới."
+        "explanation": "Slide 286–290 liệt kê bốn mặt trận: đại đoàn kết giữa các dân tộc, đoàn kết Việt Nam – Lào – Campuchia, nhân dân Á – Phi đoàn kết với Việt Nam và nhân dân thế giới đoàn kết với Việt Nam."
       },
       {
         "question_number": 13,

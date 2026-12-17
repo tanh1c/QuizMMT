@@ -1,5 +1,31 @@
 # Ôn thi Tư tưởng Hồ Chí Minh (SP1037)
 
+## Ưu tiên: Đề 09 và 10 – bài giảng & Speaker Notes
+
+Hai đề mới, mỗi đề 40 câu, được biên soạn sau khi đọc 363 slide, 254 slide có Notes và các sơ đồ SmartArt trong file **File Bài giảng học phần TTHCM.pptx** của giảng viên. Đối chiếu với tài liệu **SP1037 – Nội dung trọng tâm (15/01/2026)** và câu hỏi ôn tập giảng viên đã dặn. Đây là bộ thi thử tự biên soạn, không phải đề chính thức hay dự đoán chính xác số câu của kỳ thi.
+
+| Chương | Đề 09 | Đề 10 |
+|---|---:|---:|
+| 1. Khái niệm | 1 | 1 |
+| 2. Cơ sở, quá trình hình thành và giá trị | 3 | 3 |
+| 3. Độc lập dân tộc, CNXH | 10 | 9 |
+| 4. Đảng và Nhà nước | 12 | 12 |
+| 5. Đoàn kết dân tộc, quốc tế | 8 | 8 |
+| 6. Văn hóa, đạo đức, con người | 6 | 7 |
+| **Tổng** | **40** | **40** |
+
+- Đề 09: trọng tâm khái niệm và các cặp dễ nhầm, đặc biệt các câu thầy hỏi.
+- Đề 10: phân biệt nhóm nội dung và vận dụng tình huống/câu chuyện trong Notes.
+- Mỗi câu có một đáp án đúng, bốn phương án, giải thích và số slide (đánh số từ trang đầu PPTX). Mỗi đề phân bổ đúng 10 đáp án A/B/C/D khi không trộn đáp án.
+- Cần phân biệt **3 hình thức kiểm soát** (Đảng, tổ chức bộ máy, nhân dân) với **2 cách** (trên xuống, dưới lên), slide 220–223.
+- Chương 5 Notes slide 235 chỉ rõ tập trung điều kiện, nguyên tắc, phương thức; slide 286 gọi bốn hình thức mặt trận, không nhầm với các lực lượng ở slide 280–284.
+- Văn hóa có 4 cách tiếp cận (302), 3 nhóm vai trò (310–315); chuẩn mực bao trùm là trung với nước, hiếu với dân (327).
+- Tránh hỏi số lượng không rõ cách đếm khi slide và Notes có sự diễn đạt khác nhau (ví dụ, nhóm lực lượng đoàn kết quốc tế bao gồm cả phong trào phản chiến). Không sử dụng các ghi chú hành chính, câu chuyện ngoài phạm vi trọng tâm hay số liệu thời sự trong Notes làm kiến thức thi.
+
+Các đề 01–08 giữ lại làm đề luyện bổ sung; đã cập nhật cách diễn đạt hai câu liên quan đoàn kết quốc tế cho khớp slide 280–290. Không cần học hết 400 câu mới sử dụng được bộ ôn tập.
+
+## Ngân hàng bổ sung trước khi có PPTX (Đề 01–08)
+
 Ngân hàng gồm 320 câu tự biên soạn, chia thành 8 đề không trùng nguyên văn câu hỏi, 40 câu/đề. Mỗi câu có một đáp án đúng, giải thích ngắn và chủ đề theo chương. Nên chọn 50 phút và tắt kiểm tra đáp án để mô phỏng thi; bật kiểm tra đáp án khi luyện tập.
 
 | Đề | Nội dung | Câu |

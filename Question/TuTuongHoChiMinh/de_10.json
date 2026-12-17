@@ -1,0 +1,1289 @@
+{
+  "quiz": {
+    "title": "Tư tưởng Hồ Chí Minh (SP1037) – Đề 10 – Bám sát bài giảng & Notes: Phân biệt, vận dụng",
+    "total_questions": 40,
+    "recommended_minutes": 50,
+    "questions": [
+      {
+        "question_number": 1,
+        "question_text": "Ba phương thức xây dựng khối đại đoàn kết dân tộc theo bài giảng được xác định như thế nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vận động quần chúng; tổ chức đoàn thể phù hợp; tập hợp đoàn thể trong Mặt trận",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Vận động quần chúng; hiệp thương dân chủ; tập hợp đoàn thể trong Mặt trận",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tổ chức đoàn thể phù hợp; lấy lợi ích chung; thực hiện độc lập, tự chủ",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tin vào nhân dân; thành lập đoàn thể; đoàn kết lâu dài, chân thành",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 263–269 liệt kê ba phương thức. Các lựa chọn khác trộn phương thức với điều kiện (251), nguyên tắc Mặt trận (255) hoặc đoàn kết quốc tế (293). (Nguồn: PPTX bài giảng, slide 263–269; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "263–269"
+        }
+      },
+      {
+        "question_number": 2,
+        "question_text": "Theo slide 316, chủ trương xây dựng văn hóa trong thời kỳ xây dựng CNXH được nêu theo cách nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nền văn hóa có nội dung khoa học, đại chúng và tính chất dân chủ",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Nền văn hóa có nội dung xã hội chủ nghĩa và tính chất dân tộc",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Nền văn hóa có nội dung dân tộc và tính chất xã hội chủ nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Nền văn hóa có nội dung dân chủ và tính chất khoa học, đại chúng",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 316 phân biệt ba thời kỳ: trước Cách mạng Tháng Tám (năm nội dung), kháng chiến chống Pháp (dân tộc, khoa học, đại chúng), thời kỳ xây dựng CNXH (nội dung XHCN, tính chất dân tộc). (Nguồn: PPTX bài giảng, slide 316; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "316"
+        }
+      },
+      {
+        "question_number": 3,
+        "question_text": "Trong đại đoàn kết dân tộc, sự thống nhất trong Đảng được xem là gì nếu phân biệt với chủ thể và nền tảng?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hạt nhân của khối đại đoàn kết",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Chủ thể của khối đại đoàn kết",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Hình thức tổ chức của khối đại đoàn kết",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Nền tảng của khối đại đoàn kết",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 250 gọi sự đoàn kết thống nhất trong Đảng là hạt nhân. Chủ thể là toàn dân; nền tảng công – nông – trí thức; hình thức tổ chức là Mặt trận. (Nguồn: PPTX bài giảng, slide 245–250; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "245–250"
+        }
+      },
+      {
+        "question_number": 4,
+        "question_text": "Hồ Chí Minh vẫn đến lớp chỉnh huấn đúng giờ dù trời mưa lớn vì đã hẹn trước. Câu chuyện trực tiếp minh họa nguyên tắc nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thương yêu con người, sống có tình nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tu dưỡng đạo đức suốt đời, tự giác học tập",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Xây đi đôi với chống, lấy xây dựng là chính",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Nói đi đôi với làm, nêu gương về đạo đức",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Notes slide 341 đặt câu chuyện ngay trong mục nói đi đôi với làm, nêu gương; giữ lời hứa bằng hành động cụ thể. Thương người là chuẩn mực, không phải nguyên tắc trong câu hỏi. (Nguồn: PPTX bài giảng, slide 340–342; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "340–342"
+        }
+      },
+      {
+        "question_number": 5,
+        "question_text": "Đặc điểm lớn nhất của Việt Nam trong thời kỳ quá độ lên CNXH được Hồ Chí Minh khái quát thế nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cải biến sâu sắc xã hội cũ sang xã hội mới với sự đan xen của những yếu tố cũ và mới",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Từ một nền kinh tế thuộc địa tiến lên CNXH sau khi hoàn thành giai đoạn phát triển tư bản chủ nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Từ một nước nông nghiệp lạc hậu tiến lên CNXH, không kinh qua giai đoạn phát triển tư bản chủ nghĩa",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Cải tạo nền kinh tế cũ, xây dựng nền kinh tế hiện đại và những quan hệ xã hội mới",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 156 trích dẫn đặc điểm to nhất. Cải biến sâu sắc và sự đan xen là tính chất, đặc điểm chung; cải tạo kinh tế và quan hệ xã hội là nhiệm vụ (157). (Nguồn: PPTX bài giảng, slide 148–149, 156; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "148–149, 156"
+        }
+      },
+      {
+        "question_number": 6,
+        "question_text": "Phương châm “cầu đồng tồn dị”, lấy cái chung để hạn chế khác biệt, được gắn trực tiếp với nguyên tắc nào trong hoạt động Mặt trận?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hoạt động theo nguyên tắc hiệp thương dân chủ để đi đến nhất trí",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng Mặt trận trên nền tảng liên minh công – nông – trí thức",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Tập hợp đoàn thể, tổ chức quần chúng vào Mặt trận dân tộc thống nhất",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đoàn kết lâu dài, chặt chẽ, chân thành, giúp đỡ nhau cùng tiến bộ",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 260 đặt phương châm cầu đồng tồn dị trong nguyên tắc thứ ba: lấy cái chung để hạn chế khác biệt, đoàn kết chân thành. Hiệp thương ở slide 258 là nguyên tắc thứ hai. (Nguồn: PPTX bài giảng, slide 251, 258–261; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "251, 258–261"
+        }
+      },
+      {
+        "question_number": 7,
+        "question_text": "Một người được giao quản lý tài sản công nhưng kiên quyết không lợi dụng chức vụ để thu lợi riêng. Phẩm chất nào được thể hiện trực tiếp nhất?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kiệm – tiết kiệm, không lãng phí",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Chính – thẳng thắn, trung thực",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Liêm – trong sạch, không tham lam",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Cần – siêng năng, chăm chỉ",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 331 định nghĩa từng chữ. Không lợi dụng chức vụ để tham lợi trực tiếp là liêm; kiệm nhấn mạnh không lãng phí, chính nhấn mạnh ngay thẳng. (Nguồn: PPTX bài giảng, slide 331–334; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "331–334"
+        }
+      },
+      {
+        "question_number": 8,
+        "question_text": "Nhận định nào phản ánh đúng quan hệ giữa văn hóa và kinh tế theo bài giảng?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kinh tế và văn hóa phát triển độc lập; quan hệ giữa chúng chủ yếu thể hiện qua chính trị",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kinh tế là cơ sở của văn hóa; văn hóa tác động trở lại, thúc đẩy kinh tế phát triển",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Văn hóa quyết định sự phát triển kinh tế; kinh tế chỉ tạo điều kiện vật chất để tiếp thu văn hóa",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Văn hóa là cơ sở hạ tầng của kinh tế; kinh tế tạo thành kiến trúc thượng tầng của văn hóa",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 305 xác định văn hóa thuộc kiến trúc thượng tầng, không đứng ngoài kinh tế mà tác động tích cực trở lại kinh tế. (Nguồn: PPTX bài giảng, slide 304–306; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "304–306"
+        }
+      },
+      {
+        "question_number": 9,
+        "question_text": "Trong quan điểm về cán bộ của Nhà nước vì nhân dân, vì sao phải thống nhất vai trò người lãnh đạo với vai trò người đầy tớ?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cán bộ phải hoàn thành nhiệm vụ quản lý đồng thời phân bổ lợi ích theo thẩm quyền từng cấp",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Cán bộ phải triển khai chủ trương đồng thời thay nhân dân thực hiện quyền và nghĩa vụ làm chủ",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Cán bộ phải tận tụy phục vụ dân đồng thời đủ năng lực, trí tuệ để dẫn dắt vì lợi ích lâu dài của dân",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Cán bộ phải đại diện quyền lực nhà nước đồng thời quyết định các quyền lợi mà nhân dân được hưởng",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 207 và Notes phân biệt yêu cầu đạo đức của người đầy tớ với trí tuệ, sáng suốt của người lãnh đạo; cần cả đức và tài. (Nguồn: PPTX bài giảng, slide 205–207; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "205–207"
+        }
+      },
+      {
+        "question_number": 10,
+        "question_text": "Những người tham gia phong trào phản chiến ở các nước ủng hộ Việt Nam phù hợp với nhóm lực lượng đoàn kết quốc tế nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Các lực lượng tiến bộ, yêu chuộng hòa bình, dân chủ, tự do và công lý",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Các tổ chức liên minh chính trị giữa ba dân tộc Việt Nam, Lào, Campuchia",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Phong trào cộng sản và công nhân quốc tế trên nền tảng chủ nghĩa Mác – Lênin",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phong trào giải phóng dân tộc ở các nước thuộc địa chống chủ nghĩa đế quốc",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 280 liệt kê cả phong trào hòa bình, dân chủ và phản chiến; slide 283–284 minh họa nhóm lực lượng tiến bộ, yêu chuộng hòa bình. Không nhầm với các hình thức mặt trận. (Nguồn: PPTX bài giảng, slide 280–284; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "280–284"
+        }
+      },
+      {
+        "question_number": 11,
+        "question_text": "Trong nguyên tắc xây đi đôi với chống về đạo đức, quan hệ giữa hai nhiệm vụ được giải thích thế nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây và chống có mục tiêu độc lập, thực hiện theo hai giai đoạn",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Chống nhằm phục vụ mục tiêu xây, lấy xây làm chính",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng giá trị mới sau khi đã hoàn tất việc chống cái xấu",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Chống là mục tiêu chính, xây là điều kiện hỗ trợ việc chống",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 343 ghi muốn xây phải chống, chống nhằm mục đích xây và lấy xây làm chính. Xây dựng phẩm chất mới phải gắn với loại bỏ cái xấu. (Nguồn: PPTX bài giảng, slide 339–346; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "339–346"
+        }
+      },
+      {
+        "question_number": 12,
+        "question_text": "Vì sao đoàn kết thống nhất trong Đảng được xem là hạt nhân của khối đại đoàn kết toàn dân tộc?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vì Đảng là một thành viên ngang vai trò tổ chức với mọi thành viên trong khối đại đoàn kết",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Vì Đảng là lực lượng lãnh đạo, sự đoàn kết trong Đảng là điều kiện để đoàn kết ngoài xã hội",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Vì đoàn kết trong Đảng hình thành từ việc thống nhất hoàn toàn mọi lợi ích của các giai tầng",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Vì đoàn kết trong Đảng chính là toàn bộ nội dung đoàn kết toàn dân tộc trong mỗi giai đoạn",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 192 và 250 nêu trực tiếp đây là điều kiện xây dựng đoàn kết ngoài xã hội, bởi Đảng là đảng lãnh đạo. (Nguồn: PPTX bài giảng, slide 192, 250; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "192, 250"
+        }
+      },
+      {
+        "question_number": 13,
+        "question_text": "Trong Yêu sách của nhân dân An Nam năm 1919, hai nội dung chính là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thống nhất toàn vẹn lãnh thổ và quyền tổ chức chính quyền riêng của người dân",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Độc lập hoàn toàn về chính trị và quyền tự quyết về ngoại giao của dân tộc",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Giải phóng giai cấp lao động và quyền thành lập chính đảng riêng của giai cấp",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Bình đẳng về mặt pháp lý và các quyền tự do, dân chủ của người dân",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Notes 115–116 nêu tám điểm quy về bình đẳng pháp lý và các quyền tự do, dân chủ; không đồng nhất yêu sách năm 1919 với tuyên ngôn độc lập. (Nguồn: PPTX bài giảng, slide 115–117; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "115–117"
+        }
+      },
+      {
+        "question_number": 14,
+        "question_text": "Trong quan điểm Hồ Chí Minh về phòng, chống tiêu cực trong Nhà nước, “căn bệnh mẹ” làm nảy sinh các biểu hiện đặc quyền, tham ô, quan liêu, chia rẽ là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bệnh quan liêu",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Bệnh đặc quyền, đặc lợi",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Bệnh tư túng, chia rẽ",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Chủ nghĩa cá nhân",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 224 ghi rõ căn bệnh mẹ là chủ nghĩa cá nhân; đặc quyền, quan liêu, chia rẽ thuộc nhóm biểu hiện tiêu cực cần phòng chống. (Nguồn: PPTX bài giảng, slide 224–225; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "224–225"
+        }
+      },
+      {
+        "question_number": 15,
+        "question_text": "Nhà nước xử lý vi phạm nghiêm minh, đồng thời coi trọng giáo dục, cảm hóa, bảo đảm quyền con người. Đây trực tiếp minh họa đặc trưng nào của pháp quyền?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dân chủ gián tiếp và đại diện",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tính hợp hiến, hợp pháp",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Pháp quyền nhân nghĩa",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Phân công, phân nhiệm quyền lực",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 217 nói pháp luật có tính nhân văn, khuyến thiện. Slide 216 nhấn mạnh tôn trọng, bảo đảm quyền con người; slide 225 nêu phạt nghiêm nhưng lấy giáo dục, cảm hóa làm chủ yếu. (Nguồn: PPTX bài giảng, slide 216–217, 225; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "216–217, 225"
+        }
+      },
+      {
+        "question_number": 16,
+        "question_text": "Ngoài nền tảng Mác – Lênin, tập trung dân chủ, phê bình và tự phê bình, kỷ luật nghiêm minh tự giác, bốn nguyên tắc còn lại trong hoạt động của Đảng là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thường xuyên tự chỉnh đốn; đoàn kết thống nhất trong Đảng; liên hệ mật thiết với nhân dân; phân công phân nhiệm",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thường xuyên tự chỉnh đốn; đoàn kết thống nhất trong Đảng; liên hệ mật thiết với nhân dân; đoàn kết quốc tế",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Thường xuyên tự chỉnh đốn; hiệp thương dân chủ; liên hệ mật thiết với nhân dân; đoàn kết quốc tế",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Thường xuyên tự chỉnh đốn; đoàn kết thống nhất trong Đảng; quản lý bằng pháp luật; đoàn kết quốc tế",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 192 liệt kê tám nguyên tắc. Bốn nội dung sau cùng là tự chỉnh đốn, đoàn kết thống nhất trong Đảng, liên hệ mật thiết với nhân dân và đoàn kết quốc tế. Hiệp thương thuộc Mặt trận; quản lý bằng luật và phân công phân nhiệm thuộc Nhà nước. (Nguồn: PPTX bài giảng, slide 192; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "192"
+        }
+      },
+      {
+        "question_number": 17,
+        "question_text": "Một tổ chức Đảng thực hiện nghiêm Hiến pháp, pháp luật, tiên phong về trí tuệ và duy trì quan hệ quốc tế trong sáng. Các biểu hiện này trực tiếp thuộc nội dung nào trong bài giảng?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng Đảng là đạo đức",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng Đảng là văn minh",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Tự phê bình và phê bình trong Đảng",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đảng liên hệ mật thiết với nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 190 liệt kê sáu biểu hiện của Đảng văn minh, có hoạt động trong khuôn khổ pháp luật, tiêu biểu trí tuệ và quan hệ quốc tế trong sáng. Slide 189 nêu ba biểu hiện đạo đức. (Nguồn: PPTX bài giảng, slide 189–190; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "189–190"
+        }
+      },
+      {
+        "question_number": 18,
+        "question_text": "Một địa phương học kinh nghiệm xây dựng CNXH của nước khác nhưng điều chỉnh theo hoàn cảnh lịch sử, kinh tế của mình. Việc này phù hợp trực tiếp với nguyên tắc nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng các nhân tố mới đi đôi với đấu tranh chống cái cũ",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đoàn kết, học tập kinh nghiệm các nước anh em một cách sáng tạo",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Giữ vững độc lập dân tộc làm tiền đề để xây dựng xã hội mới",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Mọi tư tưởng và hành động dựa trên nền tảng chủ nghĩa Mác – Lênin",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 159 nói khi học tập kinh nghiệm các nước anh em không được áp đặt máy móc mà phải vận dụng sáng tạo; các phương án khác là nguyên tắc có thật nhưng không trực tiếp. (Nguồn: PPTX bài giảng, slide 158–159; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "158–159"
+        }
+      },
+      {
+        "question_number": 19,
+        "question_text": "Nội dung nào trực tiếp thuộc giá trị tư tưởng Hồ Chí Minh đối với cách mạng Việt Nam, thay vì giá trị đối với nhân loại?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Góp phần mở ra con đường giải phóng gắn với tiến bộ xã hội cho các dân tộc thuộc địa",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đề cao hợp tác hữu nghị giữa các dân tộc trên cơ sở bình đẳng và chủ quyền",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Góp phần thúc đẩy cuộc đấu tranh toàn cầu vì độc lập, dân chủ, hòa bình và phát triển",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Là nền tảng tư tưởng và kim chỉ nam của cách mạng Việt Nam",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 103–106 xác định hai giá trị đối với Việt Nam, gồm dẫn đường đến thắng lợi và soi đường cách mạng. Các ý còn lại thuộc mục giá trị đối với sự phát triển của nhân loại. (Nguồn: PPTX bài giảng, slide 103–110; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "103–110"
+        }
+      },
+      {
+        "question_number": 20,
+        "question_text": "Trong hệ thống động lực xây dựng CNXH, cặp động lực nào được Hồ Chí Minh nhấn mạnh là không thể tách rời nhau?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Năng lực sản xuất và quan hệ phân phối",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Sức mạnh đoàn kết và sự giúp đỡ quốc tế",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Lợi ích của dân và dân chủ của dân",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Hoạt động của tổ chức và phát triển kỹ thuật",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 154 ghi rõ lợi ích của dân và dân chủ của dân không thể tách rời nhau. Đây là cặp trực tiếp làm phát huy sự tự giác, sáng tạo của nhân dân. (Nguồn: PPTX bài giảng, slide 154; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "154"
+        }
+      },
+      {
+        "question_number": 21,
+        "question_text": "Một cơ quan chú trọng giúp công dân hiểu và tự giác thực hiện quyền, nghĩa vụ làm chủ; nội dung đó trực tiếp thể hiện phương diện nào?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nhà nước do nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Nhà nước thượng tôn pháp luật",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Nhà nước kiểm soát quyền lực",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Nhà nước vì nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 203–204 về Nhà nước do nhân dân nhấn mạnh dân làm chủ và năng lực thực hành dân chủ. Thượng tôn pháp luật cũng đề cao hiểu biết pháp luật, nhưng câu hỏi tập trung vào quyền, nghĩa vụ làm chủ. (Nguồn: PPTX bài giảng, slide 203–207; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "203–207"
+        }
+      },
+      {
+        "question_number": 22,
+        "question_text": "Đâu là cặp mô tả đúng đặc trưng về chủ thể xây dựng CNXH và đặc trưng về chính trị, theo thứ tự?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Chủ thể là đội ngũ quản lý nhà nước; chính trị là quan hệ bình đẳng về mặt văn hóa",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Chủ thể là liên minh các tầng lớp xã hội; chính trị là cơ chế phân phối theo lao động",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng là công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng; chính trị là chế độ dân chủ",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Xây dựng là công trình của một nền chính trị dân chủ; chính trị là sự lãnh đạo của Đảng đối với nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 151 phân biệt bốn đặc trưng, trong đó chế độ dân chủ thuộc chính trị, công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng thuộc chủ thể xây dựng. (Nguồn: PPTX bài giảng, slide 151–152; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "151–152"
+        }
+      },
+      {
+        "question_number": 23,
+        "question_text": "Mục tiêu văn hóa trong xây dựng CNXH ở Việt Nam theo tư tưởng Hồ Chí Minh là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng nền văn hóa dân tộc, khoa học và đại chúng",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng nền văn hóa dân chủ, công bằng và văn minh",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng nền văn hóa tự chủ, hiện đại và nhân nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Xây dựng nền văn hóa dân tộc, pháp quyền và tiến bộ",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 152 ghi dân tộc, khoa học, đại chúng; dân chủ, công bằng, văn minh thuộc mục tiêu quan hệ xã hội trong chính sơ đồ này. (Nguồn: PPTX bài giảng, slide 152, 316; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "152, 316"
+        }
+      },
+      {
+        "question_number": 24,
+        "question_text": "Tại sao trong điều kiện Việt Nam, thắng lợi của cách mạng giải phóng dân tộc gắn với vai trò lãnh đạo của Đảng Cộng sản?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đảng trực tiếp thay thế quần chúng trong việc giải quyết những nhiệm vụ của cách mạng",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đảng đứng giữa các giai cấp để điều hòa lợi ích mà không cần một lập trường giai cấp",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đảng giác ngộ, tập hợp và tổ chức quần chúng theo đường lối cách mạng đúng đắn",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Đảng là tổ chức liên kết các dân tộc thuộc địa và điều phối hoạt động quốc tế",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 127 gọi Đảng là nhân tố chủ quan để giai cấp công nhân hoàn thành sứ mệnh; Notes nhấn mạnh giác ngộ, tập hợp và tổ chức quần chúng. (Nguồn: PPTX bài giảng, slide 127–128, 181; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "127–128, 181"
+        }
+      },
+      {
+        "question_number": 25,
+        "question_text": "Ba hình thức kiểm soát quyền lực nhà nước được trình bày trong bài giảng là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kiểm tra của các đoàn thể; kiểm soát qua bộ máy; tuyên truyền, giáo dục luật",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kiểm tra của Đảng; kiểm soát từ trên xuống; kiểm soát từ dưới lên",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Kiểm soát từ trên xuống; kiểm soát của nhân dân; kiểm soát khi có vi phạm",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Kiểm tra của Đảng; kiểm soát qua tổ chức bộ máy; kiểm soát dựa vào nhân dân",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 220, 222, 223 tương ứng ba hình thức. Slide 221 nói riêng về hai cách kiểm soát từ trên xuống và dưới lên; không trộn hình thức với cách. (Nguồn: PPTX bài giảng, slide 220–223; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "220–223"
+        }
+      },
+      {
+        "question_number": 26,
+        "question_text": "Nhận định nào ghép đúng một yếu tố với loại cơ sở hình thành tư tưởng Hồ Chí Minh?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Việc các phong trào yêu nước theo khuynh hướng cũ thất bại – cơ sở thực tiễn",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Tư tưởng nhân văn, dân chủ của các nhà tư tưởng phương Tây – cơ sở thực tiễn",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Truyền thống yêu nước, đoàn kết của dân tộc Việt Nam – nhân tố chủ quan",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Khả năng tổng kết thực tiễn, dự báo tương lai của Hồ Chí Minh – cơ sở lý luận",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 33 chia thành ba nhóm. Sự thất bại các phong trào cũ thuộc thực tiễn Việt Nam (35–43); truyền thống và tinh hoa văn hóa thuộc lý luận, năng lực của Người thuộc nhân tố chủ quan. (Nguồn: PPTX bài giảng, slide 33–50, 69–77; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "33–50, 69–77"
+        }
+      },
+      {
+        "question_number": 27,
+        "question_text": "Tại sao nhiệm vụ đại đoàn kết toàn dân tộc phải được quán triệt trong mọi đường lối, chủ trương của Đảng?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Vì đoàn kết là biện pháp điều hòa lợi ích, chỉ cần thực hiện khi các lực lượng xã hội phát sinh mâu thuẫn",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Vì đoàn kết là yêu cầu khách quan của nhân dân, Đảng có trách nhiệm tập hợp và tổ chức sức mạnh đó",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Vì đoàn kết là nhiệm vụ riêng của tổ chức Mặt trận, Đảng cần hỗ trợ khi Mặt trận chưa đủ lực lượng",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Vì đoàn kết là phương thức chính trị dành cho giai đoạn xây dựng xã hội mới sau khi giành chính quyền",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 240–241 và Notes: cách mạng là sự nghiệp quần chúng; Đảng lãnh đạo nên phải đặt đại đoàn kết thành mục tiêu, nhiệm vụ hàng đầu. (Nguồn: PPTX bài giảng, slide 237–241; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "237–241"
+        }
+      },
+      {
+        "question_number": 28,
+        "question_text": "Hồ Chí Minh nhận xét lịch sử châu Âu chưa phải toàn thể nhân loại, cần củng cố cơ sở lịch sử của chủ nghĩa Mác bằng dân tộc học phương Đông. Điều đó minh họa quan điểm nào?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tiếp nhận kinh nghiệm ở phương Đông như một cơ sở thực tiễn độc lập với lý luận",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kế thừa văn hóa phương Đông như nền tảng tư tưởng thay cho học thuyết cách mạng",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Khái quát kinh nghiệm lịch sử châu Âu để áp dụng thống nhất vào mọi hoàn cảnh",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Vận dụng, bổ sung lý luận trên cơ sở thực tiễn và điều kiện lịch sử cụ thể",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Notes slide 67 minh họa sự bổ sung, phát triển sáng tạo chủ nghĩa Mác – Lênin; slide 73 nói tới chu trình thực tiễn – hiểu biết – lý luận – thực tiễn. (Nguồn: PPTX bài giảng, slide 67, 73; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "67, 73"
+        }
+      },
+      {
+        "question_number": 29,
+        "question_text": "Câu chuyện Hồ Chí Minh thăm gia đình người đạp xích lô trong đêm giao thừa mùa xuân độc lập đầu tiên trực tiếp làm rõ nội dung nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Độc lập phải gắn với tự do, đời sống ấm no và hạnh phúc của nhân dân",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Độc lập, tự do là quyền thiêng liêng bất khả xâm phạm của tất cả các dân tộc",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Độc lập phải gắn với thống nhất và bảo đảm toàn vẹn lãnh thổ của dân tộc",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Độc lập phải là nền độc lập thực chất trên tất cả các lĩnh vực của đất nước",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 117 đặt câu chuyện trong luận điểm độc lập có ý nghĩa khi nhân dân được hưởng tự do, cơm áo, học hành và hạnh phúc. (Nguồn: PPTX bài giảng, slide 117–123; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "117–123"
+        }
+      },
+      {
+        "question_number": 30,
+        "question_text": "Trong đoàn kết với từng nhóm lực lượng quốc tế, Hồ Chí Minh lựa chọn ngọn cờ nào đối với các dân tộc trên thế giới?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hòa bình và chống các cuộc chiến tranh xâm lược",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thống nhất trên nền tảng chủ nghĩa quốc tế vô sản",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Độc lập, tự do và quyền bình đẳng giữa các dân tộc",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 292 phân biệt ba nhóm: phong trào cộng sản/công nhân – độc lập gắn CNXH; các dân tộc – độc lập, tự do, bình đẳng; lực lượng tiến bộ – hòa bình, chống chiến tranh xâm lược. (Nguồn: PPTX bài giảng, slide 291–292; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "291–292"
+        }
+      },
+      {
+        "question_number": 31,
+        "question_text": "Nhóm nào gồm đúng ba biểu hiện bản chất giai cấp công nhân của Nhà nước Việt Nam theo Hồ Chí Minh?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đảng Cộng sản lãnh đạo; tính nhân dân, dân tộc; nguyên tắc thượng tôn pháp luật",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đảng Cộng sản lãnh đạo; định hướng XHCN; nguyên tắc hiệp thương dân chủ",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đảng Cộng sản lãnh đạo; quyền lực thuộc về dân; nguyên tắc pháp quyền nhân nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đảng Cộng sản lãnh đạo; định hướng XHCN; nguyên tắc tập trung dân chủ",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 199 trình bày ba biểu hiện này. Hiệp thương dân chủ thuộc Mặt trận; tính nhân dân, dân tộc thống nhất với bản chất công nhân nhưng được phân tích ở slide 200. (Nguồn: PPTX bài giảng, slide 199–200; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "199–200"
+        }
+      },
+      {
+        "question_number": 32,
+        "question_text": "Vì sao xây dựng con người theo Hồ Chí Minh vừa là nhiệm vụ cấp bách, vừa mang ý nghĩa chiến lược lâu dài?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con người là đối tượng của giáo dục; xây dựng con người được tách khỏi việc xây dựng các cơ chế xã hội",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Con người là mục tiêu, đồng thời là động lực quyết định thành công; xây dựng xã hội mới cần con người mới",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Con người là chủ thể thực hiện chính sách; xây dựng con người chủ yếu nhằm đáp ứng nhu cầu trước mắt",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Con người là kết quả của phát triển kinh tế; xã hội mới hoàn thành rồi mới xây dựng con người mới",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 352, 357–361 gắn hai vai trò của con người với yêu cầu khách quan, chiến lược của việc xây dựng con người; rèn luyện cá nhân kết hợp xây dựng cơ chế. (Nguồn: PPTX bài giảng, slide 352–361; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "352–361"
+        }
+      },
+      {
+        "question_number": 33,
+        "question_text": "Hồ Chí Minh ví tự phê bình và phê bình là một “thang thuốc”. Tác dụng cốt lõi được nêu là gì?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Làm cho người lãnh đạo thống nhất ý kiến trước khi mở rộng tham gia của đảng viên",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Làm cho hoạt động kiểm tra thay thế công tác giáo dục, rèn luyện cán bộ thường xuyên",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Làm cho kỷ luật trở thành chuẩn mực duy nhất để đánh giá hiệu quả công tác",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Làm cho mặt tốt phát triển và mặt xấu dần được loại bỏ trong tổ chức, cá nhân",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Notes slide 192 giải thích thang thuốc làm phần tốt nảy nở, phần xấu dần mất đi. Đây là công việc thường xuyên, không phải chỉ biện pháp xử lý kỷ luật. (Nguồn: PPTX bài giảng, slide 192; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "192"
+        }
+      },
+      {
+        "question_number": 34,
+        "question_text": "Trong các mục tiêu giải phóng, xóa bỏ áp bức, bóc lột của giai cấp này đối với giai cấp khác trực tiếp thuộc nội dung nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giải phóng giai cấp",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Giải phóng xã hội",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Giải phóng con người",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Giải phóng dân tộc",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 354 phân biệt giải phóng dân tộc, giai cấp, xã hội và con người. SmartArt slide 355 nhấn mạnh các sự giải phóng kết hợp và nối tiếp nhau; giải phóng dân tộc mở đường cho các mục tiêu tiếp theo. (Nguồn: PPTX bài giảng, slide 126, 164, 354–355; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "126, 164, 354–355"
+        }
+      },
+      {
+        "question_number": 35,
+        "question_text": "Đại hội nào chính thức khẳng định Đảng lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động?",
+        "topic": "Chương 1 – Khái niệm, đối tượng và phương pháp",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đại hội VII, năm 1991",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Đại hội IX, năm 2001",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đại hội VIII, năm 1996",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đại hội VI, năm 1986",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 11 xác định Đại hội VII là cột mốc lớn khi nêu cao tư tưởng Hồ Chí Minh. Không nhầm với Đại hội IX (2001), nơi định nghĩa được trình bày đầy đủ hơn. (Nguồn: PPTX bài giảng, slide 8, 11; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "8, 11"
+        }
+      },
+      {
+        "question_number": 36,
+        "question_text": "Nhận định nào thể hiện đúng hai nguyên tắc đoàn kết quốc tế theo tư tưởng Hồ Chí Minh?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thống nhất mục tiêu, lợi ích; xây dựng liên minh công – nông – trí thức",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đoàn kết lâu dài, chân thành; tổ chức các lực lượng dưới một lãnh đạo chung",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Thống nhất mục tiêu, lợi ích, có lý, có tình; giữ vững độc lập, tự chủ",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Hiệp thương dân chủ, tôn trọng lợi ích riêng; giữ vững độc lập, tự chủ",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 291 và 293 nêu hai nguyên tắc. Hiệp thương, nền tảng liên minh, đoàn kết lâu dài là nguyên tắc Mặt trận dân tộc thống nhất; không thay thế nguyên tắc đoàn kết quốc tế. (Nguồn: PPTX bài giảng, slide 291–293; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "291–293"
+        }
+      },
+      {
+        "question_number": 37,
+        "question_text": "Đâu là cách hiểu đúng quan hệ hai vế của nguyên tắc tập trung dân chủ trong Đảng?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tập trung quyết định nhiệm vụ chung, dân chủ quyết định mức độ chấp hành của mỗi cá nhân",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tập trung trên nền tảng dân chủ, dân chủ phải đi đến tập trung",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Tập trung trong tổ chức, dân chủ trong tư tưởng; hai mặt được thực hiện độc lập",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tập trung là tiền đề của dân chủ, dân chủ được thực hiện khi tập trung đã hoàn tất",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 192 ghi tập trung trên nền tảng dân chủ, dân chủ phải đi đến tập trung. Thảo luận và chấp hành quyết định thống nhất là hai mặt gắn bó. (Nguồn: PPTX bài giảng, slide 192; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "192"
+        }
+      },
+      {
+        "question_number": 38,
+        "question_text": "Trong quan niệm của Hồ Chí Minh về văn hóa, điểm nào làm rõ văn hóa không chỉ là những sản phẩm được sáng tạo ra?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Văn hóa còn thể hiện trong phương thức con người sử dụng các thành quả sáng tạo",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Văn hóa còn thể hiện trong việc phân loại sản phẩm theo lĩnh vực vật chất và tinh thần",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Văn hóa còn thể hiện trong sự chuyên môn hóa việc sản xuất các tác phẩm nghệ thuật",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Văn hóa còn thể hiện trong khả năng gia tăng số lượng thành quả sáng tạo vật chất",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Slide 303 nêu tính nhân văn ở kết quả, mục đích sáng tạo và cách sử dụng kết quả đó để đáp ứng nhu cầu sống. (Nguồn: PPTX bài giảng, slide 303, 305; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "303, 305"
+        }
+      },
+      {
+        "question_number": 39,
+        "question_text": "Việc tập hợp một người từng có thiếu sót nhưng thật lòng muốn cống hiến vì đất nước gần nhất với điều kiện nào để xây dựng đại đoàn kết dân tộc?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lấy lợi ích chung làm điểm quy tụ đoàn kết",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Kế thừa truyền thống yêu nước, nhân nghĩa",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Có lòng khoan dung, độ lượng với con người",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Có niềm tin vào sức mạnh của nhân dân",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Notes slide 251 giải thích mỗi người đều có ưu, khuyết điểm nên phải khoan dung, độ lượng để quy tụ lực lượng. Các phương án còn lại đều là điều kiện thật nhưng không trực tiếp chỉ tình huống này. (Nguồn: PPTX bài giảng, slide 251; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "251"
+        }
+      },
+      {
+        "question_number": 40,
+        "question_text": "Trong hình thức dân chủ gián tiếp, nếu một đại biểu không còn xứng đáng với sự tín nhiệm, quyền nào của nhân dân được Hồ Chí Minh đặc biệt đề cập?",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quyền yêu cầu đại biểu bàn giao nhiệm vụ cho người tự ứng cử khác",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Quyền chuyển thẩm quyền của đại biểu cho một cơ quan hành chính",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Quyền trực tiếp thay đại biểu giải quyết mọi công việc của cơ quan nhà nước",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Quyền bãi miễn người đại diện mà nhân dân đã lựa chọn, bầu ra",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Slide 202: quyền lực là ủy quyền của nhân dân; nhân dân có quyền kiểm soát, phê bình và bãi miễn người đại diện đã bầu. (Nguồn: PPTX bài giảng, slide 201–202; gồm nội dung và Notes nếu có.)",
+        "source": {
+          "document": "File Bài giảng học phần TTHCM.pptx",
+          "slides": "201–202"
+        }
+      }
+    ]
+  }
+}
