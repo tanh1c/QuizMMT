@@ -13,7 +13,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
     <title>NexGen Quiz | Ultimate Learning Experience</title>
-    <link rel="stylesheet" href="index.css?v=20261220-2">
+    <link rel="stylesheet" href="index.css?v=20261220-3">
 </head>
 
 <body>
@@ -27,6 +27,15 @@
 
             <div class="home-layout">
                 <main class="home-main">
+                    <section class="glass-panel home-mistake-card">
+                        <div class="home-mistake-content">
+                            <div class="mistake-kicker">Sổ câu sai</div>
+                            <div class="home-mistake-number"><strong id="home-mistake-count">0</strong> câu cần ôn</div>
+                            <p id="home-mistake-summary" class="meta">Các câu sai sẽ tự động được lưu sau khi nộp bài.</p>
+                            <p id="home-mistake-warning" class="mistake-warning hidden">Bộ nhớ trình duyệt đã đầy. Một số câu chưa lưu được.</p>
+                        </div>
+                        <button id="open-mistakes-btn" class="btn-primary" type="button">Mở sổ câu sai <span aria-hidden="true">→</span></button>
+                    </section>
                     <section class="subject-section">
                         <h2 class="section-title">📚 Tư tưởng Hồ Chí Minh (SP1037)</h2>
                         <p class="meta" style="margin-bottom: 0.75rem;">Ưu tiên 2 đề ★ bám sát 363 slide và Speaker Notes của giảng viên (80 câu có dẫn số slide). Đề 11 là đề thi thật HK222 (40 câu, đáp án tham khảo); 8 đề cũ (320 câu) để luyện thêm. Thi thử: chọn 50 phút và tắt kiểm tra đáp án.</p>
@@ -197,6 +206,53 @@
             </div>
         </div>
 
+        <!-- Persistent mistake notebook -->
+        <div id="mistake-screen" class="hidden fade-in">
+            <button id="mistake-home-btn" class="btn-outline btn-home" type="button">← Trang chủ</button>
+            <header class="mistake-header">
+                <h1>Sổ câu sai</h1>
+                <p class="meta">Những câu từng trả lời sai, kể cả từ đề cũ.</p>
+            </header>
+            <div class="mistake-stats">
+                <div class="glass-panel mistake-stat"><span>Từng sai</span><strong id="mistake-total">0</strong></div>
+                <div class="glass-panel mistake-stat"><span>Cần ôn</span><strong id="mistake-pending" class="mistake-pending-value">0</strong></div>
+                <div class="glass-panel mistake-stat"><span>Đã sửa</span><strong id="mistake-corrected" class="mistake-corrected-value">0</strong></div>
+            </div>
+            <p id="mistake-storage-warning" class="mistake-warning hidden" role="status">Bộ nhớ trình duyệt đã đầy hoặc không khả dụng. Một số câu sai chỉ được giữ trong phiên hiện tại.</p>
+            <section class="glass-panel mistake-toolbar" aria-label="Bộ lọc câu sai">
+                <div class="mistake-filter-grid">
+                    <label for="mistake-status-filter">Trạng thái
+                        <select id="mistake-status-filter" class="select-modern">
+                            <option value="pending">Cần ôn</option>
+                            <option value="corrected">Đã sửa</option>
+                            <option value="all">Tất cả</option>
+                        </select>
+                    </label>
+                    <label for="mistake-subject-filter">Môn học
+                        <select id="mistake-subject-filter" class="select-modern">
+                            <option value="all">Tất cả môn</option>
+                            <option value="tthcm">Tư tưởng Hồ Chí Minh</option>
+                            <option value="mmt">Mạng máy tính</option>
+                            <option value="cnxh">Chủ nghĩa xã hội</option>
+                            <option value="lsd">Lịch sử Đảng</option>
+                            <option value="ai">Trí tuệ nhân tạo</option>
+                            <option value="other">Đề tự tạo / khác</option>
+                        </select>
+                    </label>
+                    <label class="mistake-search-label" for="mistake-search">Tìm câu hỏi
+                        <input id="mistake-search" type="search" placeholder="Nhập nội dung, chủ đề hoặc tên đề…" autocomplete="off">
+                    </label>
+                </div>
+                <div class="mistake-toolbar-actions">
+                    <span id="mistake-result-count" class="meta" aria-live="polite">0 câu</span>
+                    <button id="mistake-resume-btn" class="btn-outline hidden" type="button">Tiếp tục lượt ôn</button>
+                    <button id="mistake-practice-btn" class="btn-primary" type="button" disabled>Luyện lại</button>
+                </div>
+            </section>
+            <div id="mistake-list" class="mistake-list"></div>
+            <button id="mistake-more-btn" class="btn-outline mistake-more hidden" type="button">Xem thêm</button>
+        </div>
+
         <!-- Quiz Screen -->
         <div id="quiz-screen" class="hidden fade-in">
 
@@ -328,13 +384,14 @@
 
                 <div class="result-actions" style="gap: 1rem;">
                     <button id="review-btn" class="btn-primary">Xem lại bài</button>
+                    <button id="result-mistakes-btn" class="btn-outline">Sổ câu sai</button>
                     <button id="result-home-btn" class="btn-outline">Quay về trang chủ</button>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="app.js?v=20261220-2"></script>
+    <script src="app.js?v=20261220-3"></script>
 </body>
 
 </html>

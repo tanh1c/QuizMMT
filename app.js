@@ -8,6 +8,8 @@ const state = {
     userAnswers: {},
     flaggedQuestions: new Set(),
     reviewMode: false,
+    fromMistakes: false,
+    mistakeSnapshotReview: false,
     checkedQuestions: new Set(), // Questions where the user clicked "Check Answer"
     activeQuizId: null, // Track current quiz type
     timer: null,
@@ -177,6 +179,11 @@ async function init() {
     const startMixBtn = document.getElementById('start-mix-btn');
     startBtn.disabled = true;
     if (startMixBtn) startMixBtn.disabled = true;
+    // The notebook is based on local history and should open even while remote banks load.
+    setupEventListeners();
+    setupMobileUI();
+    setupMistakeBook();
+    renderHistory();
     const cache = await openQuestionCache();
     const loaded = await Promise.all(entries.map(async entry => {
         try {
@@ -208,11 +215,8 @@ async function init() {
     if (startMixBtn) startMixBtn.disabled = false;
 
     setupMixControls();
-    setupEventListeners();
-    renderHistory();
     renderCustomQuizzes();
     setupFileUpload();
-    setupMobileUI();
 
     // Fix "all" chapter selection
     const allChapCard = document.querySelector('.chapter-card[data-chapter="all"]');
@@ -292,6 +296,7 @@ function updateMaxQuestionsCount() {
 }
 
 function startMixedQuiz() {
+    state.fromMistakes = false;
     const selectedIds = Array.from(document.querySelectorAll('.mix-chapter-checkbox:checked'))
         .map(cb => cb.dataset.id);
 
@@ -376,6 +381,8 @@ function renderHistory() {
 }
 
 function viewHistoryItem(index) {
+    state.fromMistakes = false;
+    state.mistakeSnapshotReview = false;
     const history = JSON.parse(localStorage.getItem('quiz_history') || '[]');
     const item = history[index];
     if (!item) return;
@@ -484,6 +491,9 @@ function setupMobileUI() {
 }
 
 function showHome() {
+    state.fromMistakes = false;
+    state.mistakeSnapshotReview = false;
+    document.getElementById('mistake-screen').classList.add('hidden');
     closeQuestionList();
     renderedQuestion = null;
     renderedReviewMode = null;
@@ -497,6 +507,7 @@ function showHome() {
     refreshProgressTags();
     syncHomeSelection();
     renderHistory();
+    updateMistakeSummary();
     window.scrollTo(0, 0);
 }
 
@@ -511,12 +522,12 @@ function setupEventListeners() {
 
     document.getElementById('back-home-btn').onclick = () => {
         if (state.reviewMode) {
-            showHome();
+            returnFromQuiz();
             return;
         }
-        if (confirm('Lưu lại tiến trình và quay về trang chủ?')) {
+        if (confirm(state.fromMistakes ? 'Lưu lại tiến trình và quay về sổ câu sai?' : 'Lưu lại tiến trình và quay về trang chủ?')) {
             saveProgress();
-            showHome();
+            returnFromQuiz();
         }
     };
 
@@ -557,6 +568,7 @@ function toggleFlag() {
 }
 
 function startQuiz() {
+    state.fromMistakes = false;
     const selectedChap = document.querySelector('.chapter-card.selected');
     if (!selectedChap) {
         alert('Vui lòng chọn một chương để bắt đầu!');
@@ -720,13 +732,19 @@ function renderQuestion() {
     renderedQuestion = q;
     renderedReviewMode = state.reviewMode;
     quizScreen.classList.toggle('review-mode', state.reviewMode);
+    quizScreen.classList.toggle('from-mistakes', state.fromMistakes);
+    const back = document.getElementById('back-home-btn');
+    const backLabel = state.fromMistakes ? 'Sổ câu sai' : 'Trang chủ';
+    back.querySelector('.back-home-label').textContent = backLabel;
+    back.title = backLabel;
+    back.setAttribute('aria-label', 'Quay về ' + backLabel);
     const questionTextEl = document.getElementById('question-text');
     const optionsListEl = document.getElementById('options-list');
     const questionCounter = document.getElementById('question-counter');
     const progressFill = document.getElementById('progress-fill');
     const chapTitle = document.getElementById('current-chap-title');
 
-    chapTitle.textContent = q.chapterName;
+    chapTitle.textContent = state.mistakeSnapshotReview && state.reviewMode ? 'Lần trả lời sai gần nhất' : q.chapterName;
     questionCounter.textContent = `Câu ${state.currentQuestionIndex + 1}/${state.selectedQuestions.length}`;
     progressFill.style.width = `${((state.currentQuestionIndex + 1) / state.selectedQuestions.length) * 100}%`;
 
@@ -866,8 +884,8 @@ function renderQuestion() {
     if (state.reviewMode) {
         submitBtn.classList.remove('hidden');
         submitBtn.classList.remove('btn-success');
-        submitBtn.textContent = "Quay về trang chủ";
-        submitBtn.onclick = showHome;
+        submitBtn.textContent = state.fromMistakes ? "Về sổ câu sai" : "Quay về trang chủ";
+        submitBtn.onclick = returnFromQuiz;
         document.getElementById('flag-btn').classList.add('hidden');
     }
 
@@ -950,7 +968,7 @@ function startTimer() {
 
 function endQuiz() {
     if (state.reviewMode) {
-        showHome();
+        returnFromQuiz();
         return;
     }
 
@@ -995,10 +1013,12 @@ function saveToHistory() {
         if (isCorrectAnswer(q, state.userAnswers[idx])) totalCorrect++;
     });
 
-    const history = JSON.parse(localStorage.getItem('quiz_history') || '[]');
+    const history = readAttemptHistory();
     let title = 'Bộ đề tùy chỉnh';
 
-    if (state.activeQuizId === 'all') {
+    if (state.activeQuizId === MISTAKE_PRACTICE_ID) {
+        title = 'Ôn câu sai';
+    } else if (state.activeQuizId === 'all') {
         title = 'Tổng hợp tất cả';
     } else if (state.activeQuizId && state.activeQuizId.startsWith('mixed_custom_')) {
         const selectedCount = document.querySelectorAll('.mix-chapter-checkbox:checked').length;
@@ -1007,7 +1027,7 @@ function saveToHistory() {
         title = state.selectedQuestions[0].chapterName;
     }
 
-    history.push({
+    const attempt = {
         title: title,
         date: new Date().toLocaleString('vi-VN', {
             day: '2-digit',
@@ -1020,16 +1040,22 @@ function saveToHistory() {
         totalQuestions: state.selectedQuestions.length,
         questions: state.selectedQuestions,
         userAnswers: state.userAnswers
-    });
+    };
 
-    // Limit history to last 20 items
+    recordMistakeAttempt(attempt);
+    history.push(attempt);
+    // The mistake notebook is independent of this recent-history limit.
     if (history.length > 20) history.shift();
-
-    localStorage.setItem('quiz_history', JSON.stringify(history));
+    try {
+        localStorage.setItem('quiz_history', JSON.stringify(history));
+    } catch (e) {
+        console.warn('Could not save history', e);
+        alert('Bộ nhớ trình duyệt không đủ để lưu lượt làm bài vào lịch sử.');
+    }
 }
 
 function clearAllData() {
-    if (confirm('⚠️ CẢNH BÁO: Bạn sẽ xóa TOÀN BỘ lịch sử làm bài và tiến trình đang dở. Hành động này KHÔNG THỂ hoàn tác!\n\nBạn có chắc chắn muốn tiếp tục?')) {
+    if (confirm('⚠️ CẢNH BÁO: Bạn sẽ xóa TOÀN BỘ lịch sử làm bài, sổ câu sai và tiến trình đang dở. Hành động này KHÔNG THỂ hoàn tác!\n\nBạn có chắc chắn muốn tiếp tục?')) {
         // Clear all quiz-related data from localStorage
         const keysToRemove = [];
         for (let i = 0; i < localStorage.length; i++) {
@@ -1039,6 +1065,8 @@ function clearAllData() {
             }
         }
         keysToRemove.forEach(key => localStorage.removeItem(key));
+        mistakeBook = null;
+        mistakeStorageWarning = false;
 
         state.allQuestions = state.allQuestions.filter(q => !q.chapterId?.startsWith('custom_'));
         renderCustomQuizzes();
@@ -1128,6 +1156,7 @@ function checkAnswer() {
 }
 
 function startReview() {
+    state.mistakeSnapshotReview = false;
     state.reviewMode = true;
     state.currentQuestionIndex = 0;
     state.navPage = 0;
@@ -1302,6 +1331,322 @@ function deleteCustomQuiz(index) {
     renderCustomQuizzes();
     refreshProgressTags();
     syncHomeSelection();
+}
+
+// A separate notebook survives the 20-attempt history limit.
+// Identifies the same question even when answer order is shuffled.
+const MISTAKE_KEY = 'quiz_mistake_book_v1';
+const MISTAKE_PRACTICE_ID = 'mistake_practice';
+const MISTAKE_BATCH_SIZE = 40;
+let mistakeBook = null;
+let mistakeStorageWarning = false;
+let mistakeVisibleLimit = 20;
+let visibleMistakes = [];
+
+function normalizedQuestionText(value) {
+    return String(value ?? '').normalize('NFC').replace(/\s+/g, ' ').trim();
+}
+
+function mistakeFingerprint(q) {
+    // Include correct-answer flags to avoid merging conflicting answer keys.
+    const options = (q.options || []).map(o =>
+        JSON.stringify([normalizedQuestionText(o.text), Boolean(o.is_correct)])
+    ).sort();
+    return JSON.stringify([normalizedQuestionText(q.question_text), options]);
+}
+
+function readAttemptHistory() {
+    try {
+        const history = JSON.parse(localStorage.getItem('quiz_history') || '[]');
+        return Array.isArray(history) ? history : [];
+    } catch (e) { return []; }
+}
+
+function applyAttemptToMistakes(book, attempt) {
+    if (!Array.isArray(attempt?.questions)) return;
+    const entries = new Map(book.items.map(item => [mistakeFingerprint(item.question), item]));
+    attempt.questions.forEach((q, i) => {
+        if (typeof q?.question_text !== 'string' || !Array.isArray(q.options) || !q.options.some(o => o.is_correct)) return;
+        const answer = attempt.userAnswers?.[i];
+        if (answer === undefined || answer === null) return; // Not attempted, not an answered mistake.
+        const key = mistakeFingerprint(q);
+        const existing = entries.get(key);
+        if (isCorrectAnswer(q, answer)) {
+            if (existing && !existing.corrected) {
+                existing.corrected = true;
+                existing.correctedDate = attempt.date;
+            }
+            return;
+        }
+        book.sequence++;
+        const item = existing || { wrongCount: 0 };
+        item.question = q;
+        item.wrongCount++;
+        item.lastWrongAnswer = answer;
+        item.lastWrongDate = attempt.date || '';
+        item.lastWrongOrder = book.sequence;
+        item.corrected = false;
+        item.correctedDate = '';
+        entries.set(key, item);
+    });
+    book.items = Array.from(entries.values());
+}
+
+function persistMistakeBook() {
+    try {
+        localStorage.setItem(MISTAKE_KEY, JSON.stringify(mistakeBook));
+        mistakeStorageWarning = false;
+    } catch (e) {
+        // Keep unsaved data in memory and report the failure instead of silently dropping it.
+        mistakeStorageWarning = true;
+        console.warn('Could not persist mistake notebook', e);
+    }
+}
+
+function getMistakeBook() {
+    if (mistakeBook) return mistakeBook;
+    try {
+        const saved = JSON.parse(localStorage.getItem(MISTAKE_KEY) || 'null');
+        if (saved?.version === 1 && Array.isArray(saved.items)) {
+            mistakeBook = saved;
+            return mistakeBook;
+        }
+    } catch (e) { console.warn('Could not read mistake notebook', e); }
+    mistakeBook = { version: 1, sequence: 0, items: [] };
+    // Migrate the still-available older submissions exactly once, in chronological order.
+    readAttemptHistory().forEach(attempt => applyAttemptToMistakes(mistakeBook, attempt));
+    persistMistakeBook();
+    return mistakeBook;
+}
+
+function recordMistakeAttempt(attempt) {
+    applyAttemptToMistakes(getMistakeBook(), attempt);
+    persistMistakeBook();
+    updateMistakeSummary();
+}
+
+function mistakeSubject(q) {
+    const chapter = state.chapters.find(c => c.id === q.chapterId);
+    const id = String(q.chapterId || '');
+    if (chapter?.category === 'tthcm' || id.startsWith('tthcm_')) return 'tthcm';
+    if (chapter?.category === 'mmt' || id.startsWith('chap')) return 'mmt';
+    if (chapter?.category === 'cnxh' || id.startsWith('Chuong') || id === 'OnTap') return 'cnxh';
+    if (chapter?.category === 'lsd' || id.startsWith('lsd_')) return 'lsd';
+    if (chapter?.category === 'ai' || id.startsWith('ai_')) return 'ai';
+    return 'other';
+}
+
+function updateMistakeSummary() {
+    const items = getMistakeBook().items;
+    const pending = items.filter(item => !item.corrected).length;
+    document.getElementById('home-mistake-count').textContent = String(pending);
+    document.getElementById('home-mistake-summary').textContent =
+        items.length ? `${items.length} câu từng sai · ${items.length - pending} đã sửa` : 'Các câu sai sẽ tự động được lưu sau khi nộp bài.';
+    document.getElementById('mistake-storage-warning').classList.toggle('hidden', !mistakeStorageWarning);
+    document.getElementById('home-mistake-warning').classList.toggle('hidden', !mistakeStorageWarning);
+    document.getElementById('result-mistakes-btn').textContent = `Sổ câu sai (${pending})`;
+}
+
+function filteredMistakeItems() {
+    const status = document.getElementById('mistake-status-filter').value;
+    const subject = document.getElementById('mistake-subject-filter').value;
+    const search = normalizedQuestionText(document.getElementById('mistake-search').value).toLocaleLowerCase('vi');
+    return getMistakeBook().items.filter(item => {
+        if (status === 'pending' && item.corrected) return false;
+        if (status === 'corrected' && !item.corrected) return false;
+        if (subject !== 'all' && mistakeSubject(item.question) !== subject) return false;
+        if (search && !normalizedQuestionText([
+            item.question.question_text, item.question.chapterName, item.question.topic
+        ].join(' ')).toLocaleLowerCase('vi').includes(search)) return false;
+        return true;
+    }).sort((a, b) => b.lastWrongOrder - a.lastWrongOrder);
+}
+
+function plainMistakeText(value) {
+    // The original question HTML is rendered in the regular review screen.
+    // On the notebook cards, show a safe plain-text preview.
+    const template = document.createElement('template');
+    template.innerHTML = String(value ?? '').replace(/<br\s*\/?\s*>/gi, ' ');
+    return normalizedQuestionText(template.content.textContent);
+}
+
+function renderMistakeBook() {
+    updateMistakeSummary();
+    const items = getMistakeBook().items;
+    const pending = items.filter(item => !item.corrected).length;
+    document.getElementById('mistake-total').textContent = String(items.length);
+    document.getElementById('mistake-pending').textContent = String(pending);
+    document.getElementById('mistake-corrected').textContent = String(items.length - pending);
+    visibleMistakes = filteredMistakeItems();
+    const list = document.getElementById('mistake-list');
+    list.replaceChildren();
+    document.getElementById('mistake-result-count').textContent = `${visibleMistakes.length} câu`;
+    const practice = document.getElementById('mistake-practice-btn');
+    const count = Math.min(visibleMistakes.length, MISTAKE_BATCH_SIZE);
+    practice.disabled = count === 0;
+    practice.textContent = count ? `Luyện lại ${count} câu` : 'Luyện lại';
+    document.getElementById('mistake-resume-btn').classList.toggle(
+        'hidden', !localStorage.getItem(`quiz_progress_${MISTAKE_PRACTICE_ID}`));
+    if (visibleMistakes.length === 0) {
+        const empty = document.createElement('div');
+        empty.className = 'glass-panel mistake-empty';
+        empty.textContent = items.length === 0
+            ? 'Chưa có câu sai. Hãy hoàn thành một đề để bắt đầu tạo sổ.'
+            : 'Không có câu nào phù hợp với bộ lọc.';
+        list.appendChild(empty);
+    }
+    visibleMistakes.slice(0, mistakeVisibleLimit).forEach((item, index) => {
+        const q = item.question;
+        const card = document.createElement('article');
+        card.className = 'glass-panel mistake-item';
+        const top = document.createElement('div');
+        top.className = 'mistake-item-meta';
+        const badge = document.createElement('span');
+        badge.className = item.corrected ? 'mistake-status corrected' : 'mistake-status pending';
+        badge.textContent = item.corrected ? 'Đã sửa' : 'Cần ôn';
+        const misses = document.createElement('span');
+        misses.textContent = `Sai ${item.wrongCount} lần`;
+        top.append(badge, misses);
+        const title = document.createElement('h3');
+        title.textContent = plainMistakeText(q.question_text);
+        const source = document.createElement('p');
+        source.className = 'meta mistake-source';
+        source.textContent = [q.chapterName, item.lastWrongDate ? `Sai lần cuối: ${item.lastWrongDate}` : ''].filter(Boolean).join(' · ');
+        const view = document.createElement('button');
+        view.type = 'button';
+        view.className = 'btn-outline mistake-view-btn';
+        view.textContent = 'Xem đáp án';
+        view.onclick = () => viewMistake(index);
+        card.append(top, title, source, view);
+        list.appendChild(card);
+    });
+    document.getElementById('mistake-more-btn').classList.toggle('hidden', visibleMistakes.length <= mistakeVisibleLimit);
+}
+
+function showMistakeScreen(resetFilters = false) {
+    closeQuestionList();
+    clearInterval(state.timer);
+    state.timer = null;
+    state.activeQuizId = null;
+    state.reviewMode = false;
+    state.fromMistakes = false;
+    state.mistakeSnapshotReview = false;
+    renderedQuestion = null;
+    renderedReviewMode = null;
+    homeScreen.classList.add('hidden');
+    quizScreen.classList.add('hidden');
+    resultScreen.classList.add('hidden');
+    document.getElementById('mistake-screen').classList.remove('hidden');
+    if (resetFilters) {
+        document.getElementById('mistake-status-filter').value = 'pending';
+        document.getElementById('mistake-subject-filter').value = 'all';
+        document.getElementById('mistake-search').value = '';
+        mistakeVisibleLimit = 20;
+    }
+    renderMistakeBook();
+    window.scrollTo(0, 0);
+}
+
+function returnFromQuiz() {
+    if (state.fromMistakes) showMistakeScreen();
+    else showHome();
+}
+
+function openMistakeQuiz() {
+    state.fromMistakes = true;
+    document.getElementById('mistake-screen').classList.add('hidden');
+    homeScreen.classList.add('hidden');
+    resultScreen.classList.add('hidden');
+    quizScreen.classList.remove('hidden');
+    renderedQuestion = null;
+    renderedReviewMode = null;
+    renderSideNav();
+    if (!state.reviewMode) {
+        submitBtn.classList.add('btn-success');
+        submitBtn.textContent = 'Nộp bài ngay';
+        submitBtn.onclick = endQuiz;
+        document.getElementById('flag-btn').classList.remove('hidden');
+        startTimer();
+    }
+    renderQuestion();
+}
+
+function viewMistake(index) {
+    if (!visibleMistakes[index]) return;
+    // Browse the filtered notebook and show the answer from the last incorrect attempt.
+    state.selectedQuestions = visibleMistakes.map(item => item.question);
+    state.userAnswers = Object.fromEntries(visibleMistakes.map((item, i) => [i, item.lastWrongAnswer]));
+    state.currentQuestionIndex = index;
+    state.navPage = Math.floor(index / state.pageSize);
+    state.flaggedQuestions = new Set();
+    state.checkedQuestions = new Set();
+    state.reviewMode = true;
+    state.mistakeSnapshotReview = true;
+    state.activeQuizId = null;
+    openMistakeQuiz();
+}
+
+function practiceMistakes(resume = false) {
+    const progressKey = `quiz_progress_${MISTAKE_PRACTICE_ID}`;
+    const saved = localStorage.getItem(progressKey);
+    if (resume) {
+        let data;
+        try { data = JSON.parse(saved || 'null'); } catch (e) {}
+        if (!data?.questions?.length) return;
+        state.selectedQuestions = data.questions;
+        state.userAnswers = data.userAnswers || {};
+        state.flaggedQuestions = new Set(data.flaggedQuestions || []);
+        state.checkedQuestions = new Set(data.checkedQuestions || []);
+        state.currentQuestionIndex = Math.max(0, Math.min(data.currentIndex || 0, data.questions.length - 1));
+        state.config.timeLimit = Number.isInteger(data.timeLimit) ? data.timeLimit : 0;
+        document.getElementById('time-limit').value = String(state.config.timeLimit);
+        state.timeRemaining = data.timeRemaining || 0;
+        state.elapsedTime = data.elapsedTime || 0;
+    } else {
+        if (!visibleMistakes.length) return;
+        if (saved && !confirm('Bạn có lượt ôn câu sai đang dở. Bắt đầu lượt mới sẽ thay thế tiến trình đó. Tiếp tục?')) return;
+        localStorage.removeItem(progressKey);
+        state.selectedQuestions = visibleMistakes.slice(0, MISTAKE_BATCH_SIZE).map(item => item.question);
+        if (state.config.shuffleQuestions) state.selectedQuestions = shuffle(state.selectedQuestions);
+        if (state.config.shuffleAnswers) state.selectedQuestions = state.selectedQuestions.map(q => ({ ...q, options: shuffle([...q.options]) }));
+        state.userAnswers = {};
+        state.flaggedQuestions = new Set();
+        state.checkedQuestions = new Set();
+        state.currentQuestionIndex = 0;
+        state.timeRemaining = state.config.timeLimit * 60;
+        state.elapsedTime = 0;
+    }
+    state.activeQuizId = MISTAKE_PRACTICE_ID;
+    state.reviewMode = false;
+    state.mistakeSnapshotReview = false;
+    state.navPage = Math.floor(state.currentQuestionIndex / state.pageSize);
+    openMistakeQuiz();
+}
+
+function setupMistakeBook() {
+    document.getElementById('open-mistakes-btn').onclick = () => showMistakeScreen(true);
+    document.getElementById('result-mistakes-btn').onclick = () => showMistakeScreen(true);
+    document.getElementById('mistake-home-btn').onclick = showHome;
+    ['mistake-status-filter', 'mistake-subject-filter', 'mistake-search'].forEach(id => {
+        document.getElementById(id).addEventListener(id === 'mistake-search' ? 'input' : 'change', () => {
+            mistakeVisibleLimit = 20;
+            renderMistakeBook();
+        });
+    });
+    document.getElementById('mistake-practice-btn').onclick = () => practiceMistakes(false);
+    document.getElementById('mistake-resume-btn').onclick = () => practiceMistakes(true);
+    document.getElementById('mistake-more-btn').onclick = () => {
+        mistakeVisibleLimit += 20;
+        renderMistakeBook();
+    };
+    window.addEventListener('storage', e => {
+        if (e.key === MISTAKE_KEY && !mistakeStorageWarning) {
+            mistakeBook = null;
+            if (!document.getElementById('mistake-screen').classList.contains('hidden')) renderMistakeBook();
+            else updateMistakeSummary();
+        }
+    });
+    updateMistakeSummary();
 }
 
 init();
