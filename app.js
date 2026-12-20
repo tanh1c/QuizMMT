@@ -204,7 +204,7 @@ async function init() {
         renderChapterCard(chap, questions.length, container);
         renderMixSelectionItem(chap, questions.length, catKey);
     }
-    startBtn.disabled = false;
+    syncHomeSelection();
     if (startMixBtn) startMixBtn.disabled = false;
 
     setupMixControls();
@@ -212,6 +212,7 @@ async function init() {
     renderHistory();
     renderCustomQuizzes();
     setupFileUpload();
+    setupMobileUI();
 
     // Fix "all" chapter selection
     const allChapCard = document.querySelector('.chapter-card[data-chapter="all"]');
@@ -219,6 +220,7 @@ async function init() {
         allChapCard.onclick = () => {
             document.querySelectorAll('.chapter-card').forEach(c => c.classList.remove('selected'));
             allChapCard.classList.add('selected');
+            syncHomeSelection();
         };
         // Show progress if exists
         const saved = localStorage.getItem('quiz_progress_all');
@@ -414,6 +416,7 @@ function renderChapterCard(chap, count, container) {
     card.onclick = () => {
         document.querySelectorAll('.chapter-card').forEach(c => c.classList.remove('selected'));
         card.classList.add('selected');
+        syncHomeSelection();
     };
     container.appendChild(card);
 }
@@ -435,7 +438,55 @@ function refreshProgressTags() {
     });
 }
 
+function syncHomeSelection() {
+    const selected = document.querySelector('.chapter-card.selected');
+    const label = document.getElementById('selected-quiz-label');
+    startBtn.disabled = !selected;
+    if (label) {
+        label.textContent = selected ? selected.querySelector('h3').textContent : 'Chọn một bộ đề để bắt đầu';
+    }
+}
+
+let renderedQuestion = null;
+let renderedReviewMode = null;
+const mobileQuery = () => window.matchMedia('(max-width: 820px)');
+
+function closeQuestionList() {
+    const dialog = document.getElementById('question-list-dialog');
+    if (dialog?.open) dialog.close();
+}
+
+function setupMobileUI() {
+    const dialog = document.getElementById('question-list-dialog');
+    const panel = document.getElementById('question-nav-panel');
+    const sidebar = document.querySelector('.quiz-sidebar');
+    const media = mobileQuery();
+    const settings = document.getElementById('quiz-settings');
+    settings.open = !media.matches;
+    const onResize = () => {
+        closeQuestionList();
+        if (!media.matches) settings.open = true;
+    };
+    if (media.addEventListener) media.addEventListener('change', onResize);
+    else media.addListener(onResize);
+    document.getElementById('open-question-list').onclick = () => {
+        state.navPage = Math.floor(state.currentQuestionIndex / state.pageSize);
+        renderSideNav();
+        document.getElementById('mobile-question-summary').textContent =
+            `Đã trả lời ${Object.keys(state.userAnswers).length}/${state.selectedQuestions.length} câu`;
+        document.getElementById('mobile-nav-host').appendChild(panel);
+        dialog.showModal();
+    };
+    document.getElementById('close-question-list').onclick = closeQuestionList;
+    dialog.addEventListener('close', () => sidebar.appendChild(panel));
+    dialog.addEventListener('click', e => { if (e.target === dialog) closeQuestionList(); });
+    syncHomeSelection();
+}
+
 function showHome() {
+    closeQuestionList();
+    renderedQuestion = null;
+    renderedReviewMode = null;
     clearInterval(state.timer);
     state.timer = null;
     state.reviewMode = false;
@@ -444,6 +495,7 @@ function showHome() {
     resultScreen.classList.add('hidden');
     homeScreen.classList.remove('hidden');
     refreshProgressTags();
+    syncHomeSelection();
     renderHistory();
     window.scrollTo(0, 0);
 }
@@ -479,7 +531,8 @@ function setupEventListeners() {
 
     // Keyboard navigation: Enter, ArrowRight to go next, ArrowLeft to go back
     document.addEventListener('keydown', (e) => {
-        if (quizScreen.classList.contains('hidden')) return;
+        if (quizScreen.classList.contains('hidden') || document.getElementById('question-list-dialog')?.open) return;
+        if (e.target.closest?.('button, input, select, textarea')) return;
 
         if (e.key === 'Enter' || e.key === 'ArrowRight') {
             if (state.currentQuestionIndex < state.selectedQuestions.length - 1) {
@@ -605,8 +658,10 @@ function renderSideNav() {
     const totalPages = Math.ceil(state.selectedQuestions.length / state.pageSize);
 
     for (let i = start; i < end; i++) {
-        const box = document.createElement('div');
+        const box = document.createElement('button');
+        box.type = 'button';
         box.className = 'nav-box';
+        box.setAttribute('aria-label', `Câu ${i+1}`);
         if (state.currentQuestionIndex === i) box.classList.add('current');
         if (state.userAnswers[i] !== undefined) box.classList.add('answered');
         if (state.flaggedQuestions.has(i)) box.classList.add('flagged');
@@ -625,7 +680,9 @@ function renderSideNav() {
         box.id = `nav-box-${i}`;
         box.onclick = () => {
             state.currentQuestionIndex = i;
+            closeQuestionList();
             renderQuestion();
+            if (!state.reviewMode) saveProgress();
         };
         grid.appendChild(box);
     }
@@ -656,6 +713,13 @@ function renderSideNav() {
 
 function renderQuestion() {
     const q = state.selectedQuestions[state.currentQuestionIndex];
+    if (!q) return;
+    const card = document.querySelector('.question-card');
+    const changed = renderedQuestion !== q || renderedReviewMode !== state.reviewMode;
+    const oldScroll = card.scrollTop;
+    renderedQuestion = q;
+    renderedReviewMode = state.reviewMode;
+    quizScreen.classList.toggle('review-mode', state.reviewMode);
     const questionTextEl = document.getElementById('question-text');
     const optionsListEl = document.getElementById('options-list');
     const questionCounter = document.getElementById('question-counter');
@@ -672,6 +736,13 @@ function renderQuestion() {
         formattedText = parseMarkdownTable(q.question_text);
     }
     questionTextEl.innerHTML = formattedText;
+    // Keep wide tables scrollable horizontally without shrinking the entire reading area.
+    questionTextEl.querySelectorAll('table').forEach(table => {
+        const wrap = document.createElement('div');
+        wrap.className = 'question-table-scroll';
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+    });
 
     optionsListEl.innerHTML = '';
     // Check Answer Logic
@@ -688,9 +759,13 @@ function renderQuestion() {
     q.options.forEach((opt, index) => {
         const item = document.createElement('div');
         item.className = 'option-item';
+        item.setAttribute('role', 'button');
+        item.tabIndex = state.reviewMode || hasChecked ? -1 : 0;
+        item.setAttribute('aria-disabled', String(state.reviewMode || hasChecked));
 
         const isSelected = state.userAnswers[state.currentQuestionIndex] === opt.text;
         if (isSelected) item.classList.add('selected');
+        item.setAttribute('aria-pressed', String(isSelected));
 
         if (state.reviewMode || hasChecked) {
             if (opt.is_correct) {
@@ -714,6 +789,9 @@ function renderQuestion() {
             saveProgress(); // Auto save on every click
             renderQuestion();
         };
+        item.onkeydown = e => {
+            if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); item.click(); }
+        };
         optionsListEl.appendChild(item);
     });
 
@@ -725,6 +803,7 @@ function renderQuestion() {
     explanationEl.textContent = showExplanation ? (q.answer_status === 'tham_khao' ? 'Đáp án tham khảo (chưa có đáp án chính thức). ' : '') + 'Giải thích: ' + explanation : '';
 
     // Update navigation buttons
+    prevBtn.disabled = state.currentQuestionIndex === 0;
     prevBtn.style.visibility = state.currentQuestionIndex === 0 ? 'hidden' : 'visible';
 
     // Auto-switch side nav page if question is out of current page
@@ -792,12 +871,25 @@ function renderQuestion() {
         document.getElementById('flag-btn').classList.add('hidden');
     }
 
+    const isLast = state.currentQuestionIndex === state.selectedQuestions.length - 1;
+    quizScreen.classList.toggle('last-question', isLast);
+    nextBtn.disabled = isLast;
     nextBtn.onclick = () => navigate(1);
+
+    if (changed) {
+        card.scrollTop = 0;
+        if (!mobileQuery().matches) window.scrollTo(0, 0);
+    } else {
+        card.scrollTop = oldScroll;
+    }
 }
 
 function navigate(direction) {
-    state.currentQuestionIndex += direction;
+    const next = state.currentQuestionIndex + direction;
+    if (next < 0 || next >= state.selectedQuestions.length) return;
+    state.currentQuestionIndex = next;
     renderQuestion();
+    if (!state.reviewMode) saveProgress();
 }
 
 function shuffle(array) {
@@ -816,6 +908,10 @@ function startTimer() {
     const timerDisplay = document.getElementById('quiz-timer');
     const timerLabel = document.querySelector('.timer-label');
     timerDisplay.classList.remove('low');
+    const startSeconds = state.config.timeLimit === 0 ? state.elapsedTime : state.timeRemaining;
+    const initialTime = `${String(Math.floor(startSeconds / 60)).padStart(2, '0')}:${String(startSeconds % 60).padStart(2, '0')}`;
+    timerVal.textContent = initialTime;
+    if (sideTimerVal) sideTimerVal.textContent = initialTime;
 
     if (state.config.timeLimit === 0) {
         if (timerLabel) timerLabel.textContent = "Thời gian đã trôi qua";
@@ -860,6 +956,7 @@ function endQuiz() {
 
     if (state.timeRemaining > 0 && state.config.timeLimit !== 0 && !confirm('Bạn có chắc chắn muốn nộp bài?')) return;
 
+    closeQuestionList();
     // Remove saved progress for this chapter as it's finished
     localStorage.removeItem(`quiz_progress_${state.activeQuizId}`);
 
@@ -869,6 +966,7 @@ function endQuiz() {
 
     calculateResults();
     saveToHistory();
+    window.scrollTo(0, 0);
 }
 
 function saveProgress() {
@@ -1023,6 +1121,10 @@ function checkAnswer() {
     state.checkedQuestions.add(state.currentQuestionIndex);
     saveProgress();
     renderQuestion();
+    const explanation = document.getElementById('answer-explanation');
+    if (mobileQuery().matches && !explanation.classList.contains('hidden')) {
+        explanation.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
 }
 
 function startReview() {
@@ -1154,6 +1256,7 @@ function renderCustomQuizzes() {
         card.onclick = () => {
             document.querySelectorAll('.chapter-card').forEach(c => c.classList.remove('selected'));
             card.classList.add('selected');
+        syncHomeSelection();
         };
 
         // Check for saved progress
@@ -1198,6 +1301,7 @@ function deleteCustomQuiz(index) {
     state.allQuestions = state.allQuestions.filter(q => q.chapterId !== quizId);
     renderCustomQuizzes();
     refreshProgressTags();
+    syncHomeSelection();
 }
 
 init();
