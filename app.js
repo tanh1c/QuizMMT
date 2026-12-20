@@ -31,7 +31,79 @@ const nextBtn = document.getElementById('next-btn');
 const prevBtn = document.getElementById('prev-btn');
 const submitBtn = document.getElementById('submit-btn');
 
-// Initialize
+// Persistent question data is isolated from localStorage (history/progress).
+// Bump this version when releasing question-bank changes; TTL also refreshes
+// content changed independently of an app release.
+const QUESTION_CACHE_NAME = 'quizmmt-questions-20261220-v1';
+const QUESTION_CACHE_TTL = 60 * 60 * 1000;
+const questionMemoryCache = new Map();
+
+async function openQuestionCache() {
+    try {
+        if (!window.caches) return null;
+        const cache = await caches.open(QUESTION_CACHE_NAME);
+        // Only delete question caches owned by this app.
+        caches.keys().then(keys => Promise.all(keys
+            .filter(k => k.startsWith('quizmmt-questions-') && k !== QUESTION_CACHE_NAME)
+            .map(k => caches.delete(k)))).catch(() => {});
+        return cache;
+    } catch (e) {
+        return null; // Private browsing / unsupported storage: network fallback.
+    }
+}
+
+function validQuestionData(data) {
+    return Array.isArray(data?.quiz?.questions) && data.quiz.questions.length > 0
+        && data.quiz.questions.every(q => typeof q.question_text === 'string'
+            && Array.isArray(q.options));
+}
+
+async function loadQuestionFile(file, cache) {
+    if (questionMemoryCache.has(file)) return questionMemoryCache.get(file);
+    let stale = null;
+    const key = new URL(file, document.baseURI).href;
+    if (cache) {
+        try {
+            const stored = await cache.match(key);
+            if (stored) {
+                const entry = await stored.json();
+                if (validQuestionData(entry.data)) {
+                    stale = entry.data;
+                    if (Date.now() - entry.savedAt < QUESTION_CACHE_TTL) {
+                        questionMemoryCache.set(file, stale);
+                        return stale;
+                    }
+                }
+            }
+        } catch (e) {
+            // Corrupt or unavailable cache must not prevent network loading.
+        }
+    }
+
+    try {
+        const response = await fetch(key, { cache: 'no-cache' });
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const data = await response.json();
+        if (!validQuestionData(data)) throw new Error('Invalid quiz data');
+        questionMemoryCache.set(file, data);
+        if (cache) {
+            try {
+                await cache.put(key, new Response(JSON.stringify({
+                    savedAt: Date.now(), data
+                }), { headers: { 'Content-Type': 'application/json' } }));
+            } catch (e) { /* storage full or restricted: memory still works */ }
+        }
+        return data;
+    } catch (e) {
+        if (stale) {
+            questionMemoryCache.set(file, stale);
+            return stale; // e.g. an offline revisit after TTL expires.
+        }
+        throw e;
+    }
+}
+
+// Initialize once per page load; screen transitions never call init again.
 async function init() {
     const categories = {
         tthcm: {
@@ -39,6 +111,7 @@ async function init() {
             chapters: [
                 { id: 'tthcm_de_09', name: '★ Đề 09 – Sát bài giảng & Notes: Trọng tâm', file: 'Question/TuTuongHoChiMinh/de_09.json' },
                 { id: 'tthcm_de_10', name: '★ Đề 10 – Sát bài giảng & Notes: Vận dụng', file: 'Question/TuTuongHoChiMinh/de_10.json' },
+                { id: 'tthcm_de_11', name: 'Đề 11 – Đề thi thật HK222 (3576)', file: 'Question/TuTuongHoChiMinh/de_11.json' },
                 { id: 'tthcm_de_01', name: 'Đề 01 – Tổng hợp trọng tâm', file: 'Question/TuTuongHoChiMinh/de_01.json' },
                 { id: 'tthcm_de_02', name: 'Đề 02 – Phân biệt khái niệm', file: 'Question/TuTuongHoChiMinh/de_02.json' },
                 { id: 'tthcm_de_03', name: 'Đề 03 – Vận dụng và tổng hợp', file: 'Question/TuTuongHoChiMinh/de_03.json' },
@@ -97,34 +170,42 @@ async function init() {
         }
     };
 
-    for (const catKey in categories) {
-        const category = categories[catKey];
-        const container = document.getElementById(category.containerId);
-
-        for (const chap of category.chapters) {
-            try {
-                const response = await fetch(chap.file);
-                const data = await response.json();
-                const questions = data.quiz.questions.map(q => ({
-                    ...q,
-                    chapterId: chap.id,
-                    chapterName: chap.name
-                }));
-
-                state.allQuestions.push(...questions);
-                state.chapters.push({
-                    ...chap,
-                    category: catKey,
-                    count: questions.length
-                });
-
-                renderChapterCard(chap, questions.length, container);
-                renderMixSelectionItem(chap, questions.length, catKey);
-            } catch (e) {
-                console.error(`Error loading ${chap.file}:`, e);
-            }
+    // Fetch independently in parallel; render in the original category order.
+    // On warm visits, cached files are read locally instead of making requests.
+    const entries = Object.entries(categories).flatMap(([catKey, category]) =>
+        category.chapters.map(chap => ({ catKey, chap, container: document.getElementById(category.containerId) })));
+    const startMixBtn = document.getElementById('start-mix-btn');
+    startBtn.disabled = true;
+    if (startMixBtn) startMixBtn.disabled = true;
+    const cache = await openQuestionCache();
+    const loaded = await Promise.all(entries.map(async entry => {
+        try {
+            return { ...entry, data: await loadQuestionFile(entry.chap.file, cache) };
+        } catch (e) {
+            console.error(`Error loading ${entry.chap.file}:`, e);
+            return { ...entry, error: e };
         }
+    }));
+    for (const { catKey, chap, container, data } of loaded) {
+        if (!data) {
+            if (container) {
+                const failed = document.createElement('p');
+                failed.className = 'meta';
+                failed.textContent = chap.name + ' – Không tải được, vui lòng tải lại trang.';
+                container.appendChild(failed);
+            }
+            continue;
+        }
+        const questions = data.quiz.questions.map(q => ({
+            ...q, chapterId: chap.id, chapterName: chap.name
+        }));
+        state.allQuestions.push(...questions);
+        state.chapters.push({ ...chap, category: catKey, count: questions.length });
+        renderChapterCard(chap, questions.length, container);
+        renderMixSelectionItem(chap, questions.length, catKey);
     }
+    startBtn.disabled = false;
+    if (startMixBtn) startMixBtn.disabled = false;
 
     setupMixControls();
     setupEventListeners();
@@ -299,6 +380,8 @@ function viewHistoryItem(index) {
 
     state.selectedQuestions = item.questions;
     state.userAnswers = item.userAnswers;
+    state.flaggedQuestions = new Set();
+    state.checkedQuestions = new Set();
     state.reviewMode = true;
     state.currentQuestionIndex = 0;
     state.navPage = 0;
@@ -335,6 +418,36 @@ function renderChapterCard(chap, count, container) {
     container.appendChild(card);
 }
 
+// Update only the state-dependent UI, retaining all loaded bank data and cards.
+function refreshProgressTags() {
+    document.querySelectorAll('.chapter-card[data-chapter]').forEach(card => {
+        const saved = localStorage.getItem(`quiz_progress_${card.dataset.chapter}`);
+        const tag = card.querySelector('.progress-tag');
+        if (saved && !tag) {
+            const next = document.createElement('div');
+            next.className = 'progress-tag';
+            next.textContent = 'Đang làm...';
+            card.style.position = 'relative';
+            card.appendChild(next);
+        } else if (!saved && tag) {
+            tag.remove();
+        }
+    });
+}
+
+function showHome() {
+    clearInterval(state.timer);
+    state.timer = null;
+    state.reviewMode = false;
+    state.activeQuizId = null;
+    quizScreen.classList.add('hidden');
+    resultScreen.classList.add('hidden');
+    homeScreen.classList.remove('hidden');
+    refreshProgressTags();
+    renderHistory();
+    window.scrollTo(0, 0);
+}
+
 function setupEventListeners() {
     startBtn.onclick = startQuiz;
     nextBtn.onclick = () => navigate(1);
@@ -342,19 +455,16 @@ function setupEventListeners() {
     submitBtn.onclick = endQuiz;
     document.getElementById('flag-btn').onclick = toggleFlag;
     document.getElementById('review-btn').onclick = startReview;
+    document.getElementById('result-home-btn').onclick = showHome;
 
     document.getElementById('back-home-btn').onclick = () => {
         if (state.reviewMode) {
-            quizScreen.classList.add('hidden');
-            homeScreen.classList.remove('hidden');
+            showHome();
             return;
         }
         if (confirm('Lưu lại tiến trình và quay về trang chủ?')) {
             saveProgress();
-            clearInterval(state.timer);
-            quizScreen.classList.add('hidden');
-            homeScreen.classList.remove('hidden');
-            location.reload(); // Refresh to show progress tags
+            showHome();
         }
     };
 
@@ -416,6 +526,19 @@ function startQuiz() {
             state.timeRemaining = data.timeRemaining;
             state.elapsedTime = data.elapsedTime;
             state.navPage = Math.floor(state.currentQuestionIndex / state.pageSize);
+            state.reviewMode = false;
+            if (Number.isInteger(data.timeLimit)) {
+                state.config.timeLimit = data.timeLimit;
+                document.getElementById('time-limit').value = String(data.timeLimit);
+            } else if (state.timeRemaining > 0 && state.config.timeLimit === 0) {
+                state.config.timeLimit = Math.ceil(state.timeRemaining / 60);
+            } else if (state.timeRemaining <= 0) {
+                state.config.timeLimit = 0;
+            }
+            document.getElementById('flag-btn').classList.remove('hidden');
+            submitBtn.classList.add('btn-success');
+            submitBtn.textContent = 'Nộp bài ngay';
+            submitBtn.onclick = endQuiz;
 
             homeScreen.classList.add('hidden');
             quizScreen.classList.remove('hidden');
@@ -432,6 +555,10 @@ function startQuiz() {
         ? [...state.allQuestions]
         : state.allQuestions.filter(q => q.chapterId === chapId);
 
+    if (state.selectedQuestions.length === 0) {
+        alert('Không tìm thấy câu hỏi. Vui lòng chọn bộ đề khác.');
+        return;
+    }
     if (state.config.shuffleQuestions) {
         state.selectedQuestions = shuffle(state.selectedQuestions);
     }
@@ -485,8 +612,7 @@ function renderSideNav() {
         if (state.flaggedQuestions.has(i)) box.classList.add('flagged');
 
         if (state.reviewMode) {
-            const correctOpt = state.selectedQuestions[i].options.find(o => o.is_correct);
-            const isCorrect = state.userAnswers[i] === correctOpt.text;
+            const isCorrect = isCorrectAnswer(state.selectedQuestions[i], state.userAnswers[i]);
             box.classList.add(isCorrect ? 'correct' : 'incorrect');
         }
 
@@ -596,7 +722,7 @@ function renderQuestion() {
     const explanation = typeof q.explanation === 'string' ? q.explanation : '';
     const showExplanation = Boolean(explanation && (state.reviewMode || hasChecked));
     explanationEl.classList.toggle('hidden', !showExplanation);
-    explanationEl.textContent = showExplanation ? 'Giải thích: ' + explanation : '';
+    explanationEl.textContent = showExplanation ? (q.answer_status === 'tham_khao' ? 'Đáp án tham khảo (chưa có đáp án chính thức). ' : '') + 'Giải thích: ' + explanation : '';
 
     // Update navigation buttons
     prevBtn.style.visibility = state.currentQuestionIndex === 0 ? 'hidden' : 'visible';
@@ -662,9 +788,7 @@ function renderQuestion() {
         submitBtn.classList.remove('hidden');
         submitBtn.classList.remove('btn-success');
         submitBtn.textContent = "Quay về trang chủ";
-        submitBtn.onclick = () => {
-            location.href = 'index.html';
-        };
+        submitBtn.onclick = showHome;
         document.getElementById('flag-btn').classList.add('hidden');
     }
 
@@ -691,6 +815,7 @@ function startTimer() {
     const sideTimerVal = document.getElementById('side-timer-val');
     const timerDisplay = document.getElementById('quiz-timer');
     const timerLabel = document.querySelector('.timer-label');
+    timerDisplay.classList.remove('low');
 
     if (state.config.timeLimit === 0) {
         if (timerLabel) timerLabel.textContent = "Thời gian đã trôi qua";
@@ -729,8 +854,7 @@ function startTimer() {
 
 function endQuiz() {
     if (state.reviewMode) {
-        quizScreen.classList.add('hidden');
-        homeScreen.classList.remove('hidden');
+        showHome();
         return;
     }
 
@@ -756,17 +880,21 @@ function saveProgress() {
         checkedQuestions: Array.from(state.checkedQuestions),
         currentIndex: state.currentQuestionIndex,
         timeRemaining: state.timeRemaining,
+        timeLimit: state.config.timeLimit,
         elapsedTime: state.elapsedTime,
         timestamp: new Date().getTime()
     };
     localStorage.setItem(`quiz_progress_${state.activeQuizId}`, JSON.stringify(data));
 }
 
+function isCorrectAnswer(question, answer) {
+    return question.options.some(option => option.is_correct && option.text === answer);
+}
+
 function saveToHistory() {
     let totalCorrect = 0;
     state.selectedQuestions.forEach((q, idx) => {
-        const correctOpt = q.options.find(o => o.is_correct);
-        if (state.userAnswers[idx] === correctOpt.text) totalCorrect++;
+        if (isCorrectAnswer(q, state.userAnswers[idx])) totalCorrect++;
     });
 
     const history = JSON.parse(localStorage.getItem('quiz_history') || '[]');
@@ -814,8 +942,10 @@ function clearAllData() {
         }
         keysToRemove.forEach(key => localStorage.removeItem(key));
 
+        state.allQuestions = state.allQuestions.filter(q => !q.chapterId?.startsWith('custom_'));
+        renderCustomQuizzes();
+        showHome();
         alert('Đã xóa toàn bộ dữ liệu!');
-        location.reload();
     }
 }
 
@@ -825,8 +955,7 @@ function calculateResults() {
 
     state.selectedQuestions.forEach((q, idx) => {
         const userAns = state.userAnswers[idx];
-        const correctOpt = q.options.find(o => o.is_correct);
-        const isCorrect = userAns === correctOpt.text;
+        const isCorrect = isCorrectAnswer(q, userAns);
 
         if (isCorrect) totalCorrect++;
 
@@ -1066,8 +1195,9 @@ function deleteCustomQuiz(index) {
     // Remove quiz
     customQuizzes.splice(index, 1);
     localStorage.setItem('quiz_custom', JSON.stringify(customQuizzes));
-
-    location.reload();
+    state.allQuestions = state.allQuestions.filter(q => q.chapterId !== quizId);
+    renderCustomQuizzes();
+    refreshProgressTags();
 }
 
 init();

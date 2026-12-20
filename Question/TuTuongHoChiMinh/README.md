@@ -62,3 +62,16 @@ Phân bổ tổng: chương 1 (6), chương 2 (46), chương 3 (78), chương 4 
 Đề 05–08 dựa trên dạng câu hỏi, nội dung, văn kiện và từ khóa của HK222, HK231, HK232, HK241. Các phương án được biên soạn lại nhằm phân biệt những khái niệm dễ nhầm, không sao chép toàn bộ đề cũ. Phân bổ từng đề có thể không đồng đều; đề HK231 đặc biệt thiên về chương 3–5, đề HK241 tăng phần Đảng và Nhà nước.
 
 **Lưu ý về đáp án tham khảo:** tài liệu HK232 có một số đáp án tô màu mâu thuẫn với nguồn gốc. Ví dụ, câu 8 hỏi bỏ sưu thuế cho dân cày nghèo thuộc [Chánh cương vắn tắt, mục C(d)](https://kllct.dlu.edu.vn/vi/tai-lieu-tham-khao-2785/chanh-cuong-van-tat-cua-dang-1930-3ed1e) (không phải Sách lược); câu 20 chuẩn mực bao trùm là [trung với nước, hiếu với dân](https://hochiminh.vn/book/tac-pham-ve-ho-chi-minh/tac-pham-trong-nuoc/phan-i-tutuong-ho-chi-minh-ve-dao-duc-334) (không phải cần, kiệm, liêm, chính). Không coi bản đáp án tô màu hoặc ghi nhớ HK241 là đáp án chính thức. Các câu không đủ rõ đã được đổi cách hỏi để có một đáp án đúng.
+
+## Đề 11 – Đề thi thật HK222 (mã 3576)
+
+Bổ sung ngày 20/12/2026 từ file **Đề thi 222.pdf** của sinh viên: đề thi cuối kỳ ngày 03/06/2023, 40 câu, 50 phút. Giữ thứ tự và các lựa chọn của đề gốc (chuẩn hóa lỗi đánh máy rõ ràng); chọn tắt trộn câu hỏi và trộn đáp án để đối chiếu trực tiếp với PDF. Tổng ngân hàng TTHCM hiện có 11 đề, 440 câu.
+
+- Đáp án và giải thích được đối chiếu với PPTX, Speaker Notes, giáo trình và tư liệu lịch sử; **không có đáp án chính thức**. Không sử dụng dấu khoanh tay trong bản scan làm đáp án chuẩn.
+- Câu 22: cả phương án B và D của đề gốc đều sai về địa bàn khởi nghĩa, nên hệ thống chấp nhận chọn một trong hai. Câu 25: đề in lặp hai phương án C và D từ câu trước; giữ nguyên để đối chiếu.
+- Các câu 2, 8, 15, 40 được đánh dấu đáp án tham khảo do cách diễn đạt chưa đủ rõ. Khi kiểm tra/xem giải thích, lưu ý ký hiệu A–D trong giải thích là của đề gốc, không phải vị trí sau khi trộn.
+- Đề 05 vẫn là đề mô phỏng dựa trên HK222, khác đề 11.
+
+## Tải dữ liệu trên web
+
+Khi quay về trang chủ từ bài làm, kết quả hoặc chế độ xem lại, web chuyển màn hình mà không tải lại trang. Ngân hàng câu hỏi được tải song song và lưu bằng Cache Storage trong một giờ, có phương án dự phòng khi cache không khả dụng hoặc khi mất mạng đã có dữ liệu cũ. Lịch sử và tiến trình tiếp tục dùng localStorage riêng biệt. Khi thay đổi ngân hàng câu hỏi cùng ứng dụng, cập nhật phiên bản cache trong app.js.

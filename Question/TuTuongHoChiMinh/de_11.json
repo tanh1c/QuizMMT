@@ -1,0 +1,1300 @@
+{
+  "quiz": {
+    "title": "Tư tưởng Hồ Chí Minh – Đề thi thật HK222 (3576) – Đáp án tham khảo",
+    "total_questions": 40,
+    "recommended_minutes": 50,
+    "questions": [
+      {
+        "question_number": 1,
+        "question_text": "Hồ Chí Minh đã dùng hình ảnh gì để nói về vai trò của đại đoàn kết dân tộc trong chiến lược cách mạng Việt Nam?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Kim chỉ nam.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Trí khôn.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Người cầm lái.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Điểm mẹ.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Hình ảnh điểm mẹ nhấn mạnh đoàn kết là nền tảng của các thành công khác. Xem slide 237–239 và bài nói tại lớp chỉnh huấn tháng 5/1957 (Tư liệu Văn kiện Đảng).",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1,
+          "reference": "https://tulieuvankien.dangcongsan.vn/c-mac-angghen-lenin-ho-chi-minh/ho-chi-minh/nghien-cuu-hoc-tap-tu-tuong/thuc-hien-nhung-loi-day-cua-chu-tich-ho-chi-minh-ve-dai-doan-ket-toan-dan-toc-2190"
+        }
+      },
+      {
+        "question_number": 2,
+        "question_text": "Một trong những nguyên nhân thúc đẩy sự ra đời của các đảng cộng sản ở nhiều nước trên thế giới vào đầu thế kỷ XX là",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cách mạng Tháng Mười Nga và phong trào công nhân thành công.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Liên Xô thành lập nhà nước Xô viết và xây dựng chủ nghĩa xã hội.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "giai cấp công nhân thế giới phát triển vượt bậc về mặt số lượng.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đẩy mạnh việc truyền bá chủ nghĩa Mác – Lênin ra khắp thế giới.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Slide 49, Speaker Notes: Quốc tế Cộng sản đẩy mạnh truyền bá chủ nghĩa Mác – Lênin và kinh nghiệm Cách mạng Tháng Mười, thúc đẩy sự ra đời của các đảng cộng sản. D sát trực tiếp với cách diễn đạt trong tài liệu. A cũng nêu một bối cảnh lịch sử liên quan, nhưng ít sát hơn.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        },
+        "answer_status": "tham_khao"
+      },
+      {
+        "question_number": 3,
+        "question_text": "Theo Hồ Chí Minh, yêu cầu cần phải có của mọi phương pháp tiếp cận và vận động quần chúng là",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "chấp hành theo đường lối của Đảng Cộng sản.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "đáp ứng được yêu cầu của thực tiễn cách mạng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "phù hợp với tâm tư, nguyện vọng của quần chúng.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "thực hiện đúng chủ trương của Mặt trận thống nhất.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mọi phương pháp tiếp cận cần phù hợp tâm tư, nguyện vọng của quần chúng và trình độ, văn hóa từng đối tượng, địa phương. Xem Notes slide 263–265; giáo trình, chương 5, phương thức vận động quần chúng.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 4,
+        "question_text": "Theo Hồ Chí Minh, đồng thời với việc chăm lo cốt cách dân tộc thì nền văn hóa Việt Nam cần phải làm gì?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thúc đẩy sản xuất phát triển kinh tế",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tiếp thu tinh hoa văn hóa nhân loại",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng tinh thần xã hội chủ nghĩa.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Triệt để tẩy trừ mọi đi hại thuộc địa",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Giữ bản sắc dân tộc đồng thời tiếp thu có chọn lọc tinh hoa văn hóa nhân loại; không đóng kín hay sao chép máy móc. Xem slide 307–309.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 5,
+        "question_text": "Theo Hồ Chí Minh, tính dân chủ trong Đảng được thể hiện ở:",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "tất cả đảng viên trong Đảng đều được tự do thảo luận, tự do hành động.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "mỗi đảng viên, mỗi đoàn viên, mỗi chi bộ đều ra sức làm tròn nhiệm vụ.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "khơi dậy tinh thần trách nhiệm và tính tích cực chủ động của đảng viên.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "ý chí thống nhất, hành động thống nhất, tạo ra quyền phục tùng chân lý.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Tính dân chủ khơi dậy trách nhiệm và sự chủ động của đảng viên. A sai vì tự do thảo luận trong tổ chức không đồng nghĩa tự do hành động bất chấp nghị quyết; D nghiêng về tập trung thống nhất. Xem Notes slide 192.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 6,
+        "question_text": "Theo Hồ Chí Minh, nếu người đảng viên sa vào chủ nghĩa cá nhân sẽ dẫn đến",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "làm tiêu tan mọi thành quả của cách mạng Việt Nam.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "mất đi lòng nhân ái, tình đồng chí yêu thương nhau.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "hoạt động của Đảng không còn phù hợp với dân tộc.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "đi chệch hướng đường lối cách mạng giải phóng dân tộc.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Chủ nghĩa cá nhân làm mất lòng tin và đe dọa các thành quả cách mạng. Xem slide 190–191, giáo trình chương 4, Đảng là đạo đức, là văn minh.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 7,
+        "question_text": "Theo Hồ Chí Minh, ngọn cờ đoàn kết của Mặt trận dân tộc thống nhất là:",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "lợi ích tối cao của dân tộc, lợi ích căn bản của nhân dân.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "xây dựng chủ nghĩa xã hội dưới sự lãnh đạo của Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "chính quyền của nhân dân, xây dựng nhà nước dân chủ.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "đấu tranh vì thắng lợi của cách mạng giải phóng dân tộc.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Điểm quy tụ của Mặt trận là lợi ích tối cao của dân tộc và lợi ích căn bản của nhân dân. Xem slide 251, 256–259.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 8,
+        "question_text": "Theo Hồ Chí Minh, sự khác biệt giữa phong trào đấu tranh giai cấp và phong trào đấu tranh dân tộc là gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mục tiêu, phương hướng, khẩu hiệu đấu tranh.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Khẩu hiệu, lực lượng, mục tiêu đấu tranh.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Lực lượng, phương thức, khẩu hiệu đấu tranh.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Phương thức, khẩu hiệu, mục tiêu đấu tranh.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Đáp án tham khảo: B. Đấu tranh dân tộc tập hợp rộng rãi lực lượng yêu nước vì độc lập; đấu tranh giai cấp tập trung vào lợi ích và giải phóng giai cấp, nên khác về lực lượng, mục tiêu, khẩu hiệu. Đề không chỉ rõ thời kỳ, phương thức cũng có thể khác nhau, vì vậy chưa thể khẳng định khóa chính thức. Xem slide 126, 129–131.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        },
+        "answer_status": "tham_khao"
+      },
+      {
+        "question_number": 9,
+        "question_text": "Bản Yêu sách của nhân dân An Nam đã chứng minh lần đầu tiên Hồ Chí Minh hình thành tư tưởng về",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "quyền độc lập, tự do của các dân tộc thuộc địa.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "quyền tự do, bình đẳng của các dân tộc thuộc địa.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "quyền sống bình đẳng của các dân tộc thuộc địa.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "quyền độc lập, toàn vẹn của các dân tộc thuộc địa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Yêu sách năm 1919 đòi bình đẳng về pháp lý và các quyền tự do dân chủ; chưa yêu cầu độc lập hoàn toàn. B gần nhất với nội dung yêu sách. Xem slide 87, 115–116.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 10,
+        "question_text": "Theo Hồ Chí Minh, trước khi đưa quần chúng ra đấu tranh, Đảng Cộng sản Việt Nam cần phải làm gì?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thuyết phục, đoàn kết, giác ngộ họ.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Giác ngộ, tập hợp, huấn luyện họ.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Tập hợp, đoàn kết, huấn luyện họ.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Giác ngộ, huấn luyện, đoàn kết họ.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đảng phải giác ngộ, tập hợp và huấn luyện quần chúng trước khi tổ chức đấu tranh. Xem Notes slide 127 và slide 181.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 1
+        }
+      },
+      {
+        "question_number": 11,
+        "question_text": "Trong tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam phải liên lạc để lôi kéo lực lượng nào về phía vô sản giai cấp?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Phú nông, trung địa chủ, tư sản.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Tiểu địa chủ, trung nông, tư sản.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Trí thức, tiểu tư sản, trung nông.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Tiểu tư sản, tiểu địa chủ, phú nông.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sách lược vắn tắt chủ trương liên lạc với tiểu tư sản, trí thức, trung nông để lôi kéo về phía vô sản, khác với sách lược đối với phú nông, trung/tiểu địa chủ chưa rõ mặt phản cách mạng. Xem Notes slide 131.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 12,
+        "question_text": "Theo Hồ Chí Minh, kết quả của việc làm tốt công tác giáo dục, tuyên truyền, hướng dẫn, giúp đỡ, vận động quần chúng là gì?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mở rộng được khối đại đoàn kết trong Mặt trận dân tộc thống nhất.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Phát huy đầy đủ vai trò, trí tuệ, khả năng to lớn của quần chúng.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Nâng cao lòng yêu nước và tinh thần đấu tranh của quần chúng.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tạo ra sự đoàn kết, gắn bó lâu dài các thành viên trong mặt trận.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mục đích trực tiếp của công tác này là phát huy vai trò, trí tuệ, khả năng và tính chủ động của nhân dân; không chỉ gia tăng số người tham gia. Xem slide 263–265 và giáo trình chương 5.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 13,
+        "question_text": "Trong tư tưởng Hồ Chí Minh, văn hóa là mục tiêu được thể hiện ở:",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Giúp con người hiểu biết quy luật phát triển của xã hội.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Nâng cao lòng yêu nước, lý tưởng cách mạng tiên phong.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Lãnh đạo nhân dân thực hiện độc lập, tự cường, tự chủ.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Khát vọng của nhân dân về các giá trị chân, thiện, mỹ.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Văn hóa là mục tiêu vì cách mạng hướng tới đời sống tinh thần, giá trị chân, thiện, mỹ của nhân dân. Những phương án còn lại thiên về vai trò động lực. Xem slide 310–315.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 14,
+        "question_text": "Chân lý thời đại “Không có gì quý hơn độc lập tự do” được Hồ Chí Minh nêu lên trong bối cảnh nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Thực dân Pháp đàn áp các phong trào đấu tranh và hoàn thành căn bản việc bình định Việt Nam.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thực dân Pháp quay lại xâm lược, cách mạng Việt Nam rơi vào tình trạng ngàn cân treo sợi tóc.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Phần lớn các nước châu Á, châu Phi, khu vực Mỹ Latinh trở thành thuộc địa, phụ thuộc đế quốc.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Đế quốc Mỹ ồ ạt đưa quân viễn chinh vào miền Nam và gây chiến tranh phá hoại ở miền Bắc.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Câu nói được nêu trong lời kêu gọi ngày 17/7/1966, giữa bối cảnh chiến tranh chống Mỹ. Xem slide 116 (sơ đồ).",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 15,
+        "question_text": "Từ “ta” trong câu: \"ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc và nhân dân thì ta đoàn kết với họ” của Hồ Chí Minh là nói đến ai?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "toàn thể nhân dân Việt Nam.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "liên minh công nhân, nông dân.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "giai cấp công nhân lao động.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "công nhân, nông dân, trí thức.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Trong phạm vi câu hỏi về chủ thể đại đoàn kết dân tộc, A là phương án phù hợp nhất: toàn thể nhân dân, không giới hạn ở liên minh làm nền tảng. Xem slide 243–244 và 248–250.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        },
+        "answer_status": "tham_khao"
+      },
+      {
+        "question_number": 16,
+        "question_text": "Tìm phương án sai: Theo Hồ Chí Minh, yếu tố quy định phương pháp tiếp cận và vận động quần chúng là:",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "phong tục tập quán địa phương.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "đường lối cách mạng của Đảng.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "thực tế trình độ dân trí, văn hóa.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "nguyện vọng của quần chúng.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Giáo trình chương 5 xác định phương pháp vận động phù hợp tâm tư, nguyện vọng, trình độ dân trí và văn hóa, kể cả phong tục tập quán. Vì thế B không thuộc nhóm căn cứ trực tiếp về đối tượng được vận động (không có nghĩa vận động trái đường lối). Xem Notes slide 263–265.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 17,
+        "question_text": "“Kiên quyết nhất, hăng hái nhất, trong sạch nhất, tận tâm tận lực phụng sự Tổ quốc và nhân dân” là nhận xét của Hồ Chí Minh về",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "đảng viên.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "thanh niên.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "công nhân.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "nông dân.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đây là cách Hồ Chí Minh mô tả đội ngũ đảng viên ưu tú, tiên phong của Đảng, tận tâm phụng sự Tổ quốc và nhân dân. Xem Notes slide 128, slide 189.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 18,
+        "question_text": "Tư tưởng về độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ được Hồ Chí Minh thể hiện qua các tác phẩm nào?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tuyên ngôn độc lập, Di chúc.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Thư gửi đồng bào Nam Bộ, Di chúc",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Lời kêu gọi toàn quốc kháng chiến",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Cương lĩnh đầu tiên của Đảng",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Slide 122–123 minh họa cụ thể bằng Thư gửi đồng bào Nam Bộ (1946) và Di chúc, khẳng định thống nhất đất nước. B là cặp văn bản bám sát bài giảng.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 19,
+        "question_text": "Việc chưa nêu ra chủ trương đấu tranh “người cày có ruộng” khi sáng lập Đảng Cộng sản Việt Nam đã thể hiện tư tưởng gì ở Hồ Chí Minh:",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Đề cao nhiệm vụ chống đế quốc, giải phóng dân tộc đặt lên hàng đầu.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Nhiệm vụ chống đế quốc và chống phong kiến phải thực hiện đồng thời.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Bỏ qua nhiệm vụ chống phong kiến, mang lại ruộng đất cho nông dân.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tập trung nhấn mạnh đến sứ mệnh lịch sử giải phóng giai cấp công nhân.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cương lĩnh đầu tiên ưu tiên nhiệm vụ chống đế quốc và độc lập dân tộc, giải quyết vấn đề ruộng đất theo sách lược phù hợp thực tiễn, không phủ nhận nhiệm vụ chống phong kiến. Xem slide 94, 126, 131.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2
+        }
+      },
+      {
+        "question_number": 20,
+        "question_text": "Theo Hồ Chí Minh, “Đảng phải luôn luôn tẩy bỏ những thành phần hủ hoá ra ngoài” sẽ giúp cho Đảng luôn luôn.",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "tạo ra không khí dân chủ ở trong Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "cùng một ý chí, muôn người như một.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "giữ được tính kỷ luật sắt ở trong Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "lớn mạnh cả về số lượng và chất lượng.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Tác phẩm Sửa đổi lối làm việc nêu yêu cầu chọn người trung thành, hăng hái và loại bỏ phần tử hủ hóa; theo giáo trình chương 4 điều đó góp phần để Đảng phát triển về cả số lượng và chất lượng.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 2,
+          "reference": "https://hcma.vn/Pages/chi-tiet-tin-tuc.aspx?ItemID=3541"
+        }
+      },
+      {
+        "question_number": 21,
+        "question_text": "Theo Hồ Chí Minh, điều kiện để giữ cho kỷ luật trong Đảng luôn được nghiêm minh và bền lâu là",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "lòng tự giác của đảng viên.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "lợi ích lâu dài của đảng viên.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "tính đoàn kết của đảng viên.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "sự nhận thức của đảng viên.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Kỷ luật nghiêm minh phải dựa trên lòng tự giác của đảng viên đối với nhiệm vụ và tổ chức, chứ không chỉ áp lực bên ngoài. Xem Notes slide 192.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 22,
+        "question_text": "Tìm phương án sai: Điểm giống nhau ở các cuộc khởi nghĩa vũ trang của Nguyễn Thiện Thuật, Đinh Công Tráng, Nguyễn Quang Bích vào cuối thế kỷ XIX là",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "đều do sĩ phu lãnh đạo.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "đều diễn ra ở miền Trung.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "đều bị thực dân đàn áp.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "đều diễn ra ở miền Bắc.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Đề gốc lỗi một đáp án: cả B và D đều sai. Nguyễn Thiện Thuật lãnh đạo Bãi Sậy ở Bắc Bộ, Nguyễn Quang Bích hoạt động vùng Tây Bắc; Đinh Công Tráng lãnh đạo Ba Đình tại Thanh Hóa (Bắc Trung Bộ). Chọn B hoặc D đều được tính đúng khi luyện tập. Tên nhân vật được sửa lỗi chính tả theo tài liệu lịch sử.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3,
+          "reference": "https://dsvh.gov.vn/khu-luu-niem-nguyen-thien-thuat-tinh-hung-yen-3321 ; https://hannom.vass.gov.vn/hop-tac-trong-nuoc/hoat-dong-tu-van-chuyen-mon-han-nom-cua-can-bo-vien-nghien-cuu-han-nom-tai-xa-ba-dinh-tinh-thanh-hoa-582223"
+        },
+        "answer_status": "de_goc_ambiguous"
+      },
+      {
+        "question_number": 23,
+        "question_text": "Chủ trương xây dựng văn hoá của Hồ Chí Minh trong giai đoạn trước Cách mạng Tháng Tám 1945 là gì?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Xây dựng tinh thần độc lập tự cường, biết làm lợi cho quần chúng.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng đời sống tinh thần, đạo đức phục vụ quần chúng nhân dân.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Xây dựng nền văn hóa mang tính chất dân tộc, khoa học, đại chúng.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Xây dựng nền văn hoá có nội dung xã hội chủ nghĩa và toàn dân.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Trong ghi chép năm 1943, Hồ Chí Minh chủ trương xây dựng tâm lý độc lập tự cường, luân lý hy sinh mình làm lợi cho quần chúng, xã hội, chính trị, kinh tế. A khớp hai nội dung đầu. Xem Notes slide 316.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 24,
+        "question_text": "Điểm mới của nền nông nghiệp Việt Nam dưới ách cai trị của thực dân Pháp là",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "được ứng dụng khoa học kỹ thuật tiên tiến.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "xuất hiện mâu thuẫn giữa nông dân và địa chủ.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "sự gia tăng về số lượng của giai cấp địa chủ.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "phát triển công nhân làm việc trong đồn điền.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Khai thác thuộc địa, lập đồn điền dẫn tới phát triển đội ngũ công nhân nông nghiệp làm thuê; mâu thuẫn nông dân – địa chủ đã tồn tại từ trước. Xem slide 36–43.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 25,
+        "question_text": "Để làm tròn nhiệm vụ mà cách mạng giao phó, Hồ Chí Minh yêu cầu các văn nghệ sĩ phải:",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "lập trường tư tưởng vững vàng.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "tinh thần lạc quan cách mạng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "sự gia tăng về số lượng của giai cấp địa chủ.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "phát triển công nhân làm việc trong đồn điền.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Theo tư tưởng văn hóa là một mặt trận, người nghệ sĩ cần lập trường tư tưởng vững vàng để thực hiện nhiệm vụ cách mạng. Xem slide 314–315 và giáo trình chương 6. Lưu ý bản đề gốc in lặp hai lựa chọn C, D của câu 24; giữ nguyên để đối chiếu.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        },
+        "answer_status": "de_goc_typo"
+      },
+      {
+        "question_number": 26,
+        "question_text": "Mục tiêu cách mạng “Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công chia cho dân cày nghèo” được Hồ Chí Minh thể hiện trong tác phẩm nào ?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Điều lệ vắn tắt của Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Sách lược vắn tắt của Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Chương trình tóm tắt của Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Chánh cương vắn tắt của Đảng.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Chủ trương tịch thu ruộng đất của đế quốc làm của công để chia cho dân cày nghèo thuộc mục kinh tế trong Chánh cương vắn tắt năm 1930, không phải Sách lược vắn tắt.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 27,
+        "question_text": "Theo Hồ Chí Minh, cơ sở nào để Đảng Cộng sản Việt Nam trở thành lực lượng lãnh đạo Mặt trận dân tộc thống nhất?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Năng lực nắm bắt và vận dụng sáng tạo chủ nghĩa Mác – Lênin.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Năng lực thuyết phục quần chúng nhân dân tham gia cách mạng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Năng lực phát hiện ra quy luật vận động khách quan của lịch sử.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Năng lực giữ gìn kỷ luật nghiêm khắc đảng viên từ trên xuống dưới.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Slide 257 nói năng lực nắm bắt thực tiễn, phát hiện quy luật khách quan để vạch đường lối và phương pháp cách mạng phù hợp. C sát nhất với cách diễn đạt này.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 28,
+        "question_text": "Việc xác định rõ bản chất, thủ đoạn của chủ nghĩa đế quốc, thực dân đã thể hiện điều gì ở Hồ Chí Minh?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bản lĩnh tư duy độc lập, tự chủ, sáng tạo, giàu tính phê phán.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Vốn sống và thực tiễn cách mạng phong phú, phi thường.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Lý tưởng cao cả, hoài bão lớn cứu nước và ý chí nghị lực to lớn.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Năng lực tổng kết thực tiễn và dự báo tương lai chính xác.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Giáo trình chương 2, mục tài năng hoạt động và tổng kết thực tiễn: vốn sống phong phú và hoạt động tại nhiều nước giúp Người hiểu rõ bản chất, thủ đoạn của chủ nghĩa đế quốc và thực dân. Xem slide 73–75.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 29,
+        "question_text": "“Chỉ có những người cách mạng chân chính mới thu hái được những điều hiểu biết quý báu của các đời trước để lại” là lời dạy của ai ?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ăngghen.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Lênin.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Các Mác.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Hồ Chí Minh.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đây là lời Lênin được Hồ Chí Minh dẫn lại trong bài Nói về công tác huấn luyện và học tập (1950). Đoạn tiếp theo xác nhận đó là lời Lênin; không nhầm người dẫn với người được dẫn.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3,
+          "reference": "https://btllang.bqp.vn/tin-tuc/tin-tong-hop/6468-ho-chi-minh-ve-cong-tac-tu-tuong-van-hoa-thoi-ky-1946-1954-phan-8.html"
+        }
+      },
+      {
+        "question_number": 30,
+        "question_text": "Tìm phương án sai: Hồ Chí Minh tiếp cận văn hóa từ góc độ",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tinh thần của xã hội, thuộc kiến trúc thượng tầng.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đời sống vật chất của xã hội, thuộc cơ sở hạ tầng.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Theo phương thức sử dụng các công cụ sinh hoạt.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tổng hợp phương thức sinh hoạt của con người.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): B sai: văn hóa không đồng nhất với đời sống vật chất thuộc cơ sở hạ tầng. Bốn góc độ gồm nghĩa rộng, hẹp, hẹp hơn và phương thức sử dụng công cụ sinh hoạt. Xem slide 302–305.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 31,
+        "question_text": "Trong tư tưởng Hồ Chí Minh, một nguyên tắc chiến lược quyết định thắng lợi của cách mạng Việt Nam là",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "chủ nghĩa yêu nước là sức mạnh của cách mạng.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "không có gì quý hơn độc lập, tự do, hạnh phúc.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "đoàn kết dân tộc gắn liền với đoàn kết quốc tế.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "khoan dung và hòa hiếu với các dân tộc lân bang.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đại đoàn kết dân tộc phải gắn với đoàn kết quốc tế để kết hợp sức mạnh dân tộc và sức mạnh thời đại. Xem slide 271–274, 299.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 3
+        }
+      },
+      {
+        "question_number": 32,
+        "question_text": "Hồ Chí Minh đưa ra quan niệm về văn hóa duy nhất theo nghĩa rộng trong bối cảnh nào?",
+        "topic": "Chương 6 – Văn hóa, đạo đức, con người",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lãnh đạo nhân dân làm Cách mạng Tháng Tám.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Trên cương vị Chủ tịch nước, Chủ tịch Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Chuẩn bị thành lập Đảng Cộng sản Việt Nam.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Bị tù đày trong nhà lao của Tưởng Giới Thạch.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Quan niệm văn hóa theo nghĩa rộng được Hồ Chí Minh ghi năm 1943 trong thời gian bị giam tại Trung Quốc. Xem slide 303, Notes slide 316 và giáo trình chương 6.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 33,
+        "question_text": "Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc chỉ trở thành lực lượng to lớn khi nào?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quần chúng được tổ chức thành một khối vững chắc.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "Quần chúng được huấn luyện phương pháp đấu tranh.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Quần chúng được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Quần chúng được giác ngộ về con đường cách mạng.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đông người chưa tự tạo sức mạnh: quần chúng phải được tổ chức thành khối vững chắc, điển hình là Mặt trận dân tộc thống nhất. Xem slide 253–257.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 34,
+        "question_text": "Quan điểm nào sau đây thể hiện Hồ Chí Minh đã tiếp thu tư tưởng Phật giáo?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Mỗi đảng viên và cán bộ phải thực sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, chí công vô tư.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Đảng Cộng sản Việt Nam phải sẵn sàng vui vẻ làm trâu ngựa, làm tôi tớ trung thành của quân chúng nhân dân.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Đồng bào ta đại đoàn kết, hy sinh của cải xương máu, kháng chiến đến cùng để đánh tan thực dân phản động.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Con người nên sống gắn bó với thiên nhiên, hòa đồng với thiên nhiên, hơn nữa phải biết bảo vệ môi trường.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): C thuộc thư gửi Hội Phật tử năm 1947, vận dụng tinh thần từ bi cứu khổ vào đoàn kết cứu nước. D gắn với ảnh hưởng Lão giáo, A thuộc đạo đức cách mạng. Xem slide 59–60 và giáo trình chương 2.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4,
+          "reference": "https://hcmunre.edu.vn/upload/elfinder/Trang%20Khoa/Khoa%20Luat%20%26LLCT/Ph%E1%BA%A7n%201_GT%20h%E1%BB%8Dc%20ph%E1%BA%A7n%20T%C6%B0%20t%C6%B0%E1%BB%9Fng%20HCM%20%28K%29%20Tr%20%C4%91%E1%BA%A7u-Tr68.pdf"
+        }
+      },
+      {
+        "question_number": 35,
+        "question_text": "Theo Hồ Chí Minh, một trong những biểu hiện về lòng tuyệt đối trung thành với Đảng của cán bộ, đảng viên là lúc nào cũng",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "tôn trọng phát huy quyền làm chủ của quần chúng nhân dân.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "ra sức tu dưỡng, rèn luyện, trau dồi đạo đức cách mạng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "nghiêm chỉnh thực hiện đường lối, nghị quyết của Đảng.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "đặt lợi ích dân tộc lên trước, lên trên lợi ích của cá nhân.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Trung thành với Đảng biểu hiện trực tiếp qua nghiêm chỉnh chấp hành đường lối, nghị quyết, chủ trương; các lựa chọn khác là những yêu cầu đạo đức liên quan. Xem slide 193.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 36,
+        "question_text": "Theo Hồ Chí Minh, đoàn kết thống nhất trong Đảng trước hết được thể hiện ở sự đoàn kết của",
+        "topic": "Chương 4 – Đảng và Nhà nước",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tất cả mọi cán bộ, đảng viên.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Ban Chấp hành Trung ương Đảng.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Cấp ủy, những cán bộ chủ chốt.",
+            "is_correct": true
+          },
+          {
+            "id": "d",
+            "text": "Bộ Chính trị, Ban Bí thư trung ương.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Đoàn kết trong Đảng trước hết đòi hỏi đoàn kết ở cấp ủy và đội ngũ cán bộ chủ chốt, làm gương cho toàn Đảng. Xem slide 192, 250 và giáo trình chương 4.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 37,
+        "question_text": "Quan điểm nào của Quốc tế Cộng sản làm giảm đi tính sáng tạo, chủ động của nhân dân các nước thuộc địa chống thực dân?",
+        "topic": "Chương 3 – Độc lập dân tộc và CNXH",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cuộc đấu tranh của nhân dân thuộc địa phải chủ trọng thâu hết ruộng đất của đế quốc làm của công.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Hai nhiệm vụ chống đế quốc và chống phong kiến phải được thực hiện đồng thờ, khăng khít, nương tựa với nhau.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "Cách mạng giải phóng các dân tộc thuộc địa chỉ thắng lợi khi gắn bó chặt chẽ với phong trào vô sản thế giới.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Chỉ khi giai cấp vô sản giành thắng lợi ở các nước tư bản tiên tiến thì các nước thuộc địa mới được giải phóng.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): D mô tả quan điểm đặt thắng lợi của thuộc địa phụ thuộc vào thắng lợi vô sản tại chính quốc; Hồ Chí Minh khẳng định thuộc địa có thể thắng lợi trước. Xem Notes slide 132 và SmartArt slide 133.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 38,
+        "question_text": "Tìm phương án sai: Theo Hồ Chí Minh, đại đoàn kết toàn dân tộc thực sự được biểu hiện ở:",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "nền tảng liên minh công-nông trí.",
+            "is_correct": true
+          },
+          {
+            "id": "b",
+            "text": "nhất trí ở mục đích và lập trường.",
+            "is_correct": false
+          },
+          {
+            "id": "c",
+            "text": "vừa đoàn kết và vừa đấu tranh.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "phê bình trên lập trường vì nước.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): A là phương án sai theo đúng nhóm biểu hiện đoàn kết thực sự được hỏi: liên minh công – nông – trí là nền tảng tổ chức, còn nhất trí mục đích, vừa đoàn kết vừa đấu tranh, phê bình vì nước vì dân là các biểu hiện trong đoạn trích. Xem Notes slide 261.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 39,
+        "question_text": "Theo Hồ Chí Minh, muốn làm người cộng sản thì phải có điều gì?",
+        "topic": "Chương 2 – Cơ sở, quá trình hình thành",
+        "options": [
+          {
+            "id": "a",
+            "text": "Lòng yêu nước nhiệt thành và khát vọng cứu nước.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Hiểu biết sâu sắc kho tàng tri thức của nhân loại.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Tinh thần lạc quan, sáng tạo, vì nghĩa thương người.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Tinh thần đấu tranh anh dũng, bất khuất vì dân tộc.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Slide 68: Hồ Chí Minh trở thành người cộng sản trên cơ sở hiểu biết sâu sắc kho tàng tri thức nhân loại. Các phẩm chất khác có vai trò nhưng B sát với cách diễn đạt của bài giảng.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        }
+      },
+      {
+        "question_number": 40,
+        "question_text": "Hồ Chí Minh dùng tình thân ái để làm gì trong cách mạng Việt Nam?",
+        "topic": "Chương 5 – Đại đoàn kết và đoàn kết quốc tế",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quy tụ các tầng lớp, giai cấp vào Mặt trận.",
+            "is_correct": false
+          },
+          {
+            "id": "b",
+            "text": "Xây dựng khối đại đoàn kết toàn dân tộc.",
+            "is_correct": true
+          },
+          {
+            "id": "c",
+            "text": "Cảm hóa những đồng bào lầm đường lạc lối.",
+            "is_correct": false
+          },
+          {
+            "id": "d",
+            "text": "Xây dựng đoàn kết, thống nhất trong Đảng.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Theo ký hiệu đáp án của đề gốc (trước khi trộn): Đáp án tham khảo B: tinh thần thân ái, vì nước, vì dân dùng để đoàn kết thực sự, giúp nhau tiến bộ trong khối đại đoàn kết dân tộc (Notes slide 260–261). A hẹp hơn phạm vi, C gần với khoan dung, D là nội dung khác về đoàn kết trong Đảng.",
+        "source": {
+          "document": "Đề thi 222.pdf (HK222 – mã 3576)",
+          "page": 4
+        },
+        "answer_status": "tham_khao"
+      }
+    ]
+  }
+}
